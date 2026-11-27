@@ -1,0 +1,60 @@
+
+/* ==========================================================================
+   MAVIX SOLUTIONS - ANIMATIONS (CSS keyframes)
+   GSAP handles scroll reveals, hero intro, tilt and transitions in JS.
+   ========================================================================== */
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+@keyframes gradientShift {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes pulseDot {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(20, 224, 255, 0.6); }
+  50%      { box-shadow: 0 0 0 8px rgba(20, 224, 255, 0); }
+}
+
+@keyframes scrollLine {
+  0%   { transform: translateY(-100%); }
+  60%  { transform: translateY(100%); }
+  100% { transform: translateY(100%); }
+}
+
+@keyframes floatY {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-12px); }
+}
+
+@keyframes panelFailsafe {
+  to { transform: scaleY(0); }
+}
+
+.marquee__track { animation: marquee 45s linear infinite; }
+.marquee:hover .marquee__track { animation-play-state: paused; }
+
+.text-gradient { animation: gradientShift 8s ease-in-out infinite; }
+
+.about__card-dot { animation: pulseDot 2s ease-in-out infinite; }
+
+.hero__scroll-line::after { animation: scrollLine 2.2s var(--ease-io) infinite; }
+
+.float { animation: floatY 6s ease-in-out infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  .marquee__track { animation: none; }
+}
+@keyframes pulseDot {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(0, 188, 253, 0.6); }
+  50%      { box-shadow: 0 0 0 8px rgba(0, 188, 253, 0); }
+}

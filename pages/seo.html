@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SEO Services | Mavix Solutions</title>
+
+    <meta name="description"
+        content="Mavix Solutions provides professional SEO services to improve website visibility, search engine rankings, organic traffic and online growth.">
+
+    <meta name="theme-color" content="#101124">
+
+    <script>
+        if (sessionStorage.getItem("mavix-nav")) {
+            document.documentElement.classList.add("is-transitioning");
+        }
+    </script>
+
+    <link rel="icon" type="image/png" href="../assets/images/logo.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/animations.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+
+<body class="page-web-development">
+
+    <!-- Preloader -->
+    <div class="preloader" id="preloader" aria-hidden="true">
+        <div class="preloader__inner">
+            <img src="../assets/images/logo.png" alt="" class="preloader__logo">
+            <div class="preloader__bar">
+                <span class="preloader__bar-fill" id="preloaderFill"></span>
+            </div>
+            <p class="preloader__text">Loading experience</p>
+        </div>
+    </div>
+
+    <!-- Page Transition -->
+    <div class="page-transition" id="pageTransition" aria-hidden="true">
+        <span class="page-transition__panel"></span>
+        <span class="page-transition__panel"></span>
+        <span class="page-transition__panel"></span>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor" id="cursor" aria-hidden="true">
+        <span class="cursor__dot"></span>
+        <span class="cursor__ring"></span>
+    </div>
+
+    <a href="#main" class="skip-link">Skip to content</a>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container header__inner">
+
+            <a href="../index.html" class="header__logo" aria-label="Mavix Solutions Home">
+                <img src="../assets/images/logo.png" alt="Mavix Solutions">
+            </a>
+
+            <nav class="nav" id="nav" aria-label="Main navigation">
+                <ul class="nav__list">
+                    <li><a href="../index.html" class="nav__link">Home</a></li>
+                    <li><a href="../about.html" class="nav__link">About</a></li>
+
+                    <li class="nav__item--dropdown">
+                        <a href="../services.html" class="nav__link">Services</a>
+                        <ul class="nav__dropdown">
+                            <li><a href="web-development.html">Web Development</a></li>
+                            <li><a href="mobile-app-development.html">Mobile Apps</a></li>
+                            <li><a href="ai-automation.html">AI Automation</a></li>
+                            <li><a href="ai-integrations.html">AI Integrations</a></li>
+                            <li><a href="digital-marketing.html">Digital Marketing</a></li>
+                            <li><a href="seo.html">SEO</a></li>
+                            <li>
+                                <a href="branding-design.html">Branding &amp; Graphic Design</a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <li><a href="../projects.html" class="nav__link">Projects</a></li>
+                    <li><a href="../team.html" class="nav__link">Team</a></li>
+                    <li><a href="../testimonials.html" class="nav__link">Testimonials</a></li>
+
+                    <li><a href="../contact.html" class="nav__link">Contact Us</a></li>
+                </ul>
+            </nav>
+
+            <div class="header__actions">
+                <a href="../contact.html" class="btn btn--primary btn--sm header__cta">
+                    Let's Talk
+                </a>
+
+                <button class="burger" id="burger" aria-label="Open menu"
+                    aria-controls="mobileMenu" aria-expanded="false">
+                    <span class="burger__line"></span>
+                    <span class="burger__line"></span>
+                    <span class="burger__line"></span>
+                </button>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <nav class="mobile-menu__nav">
+            <a href="../index.html" class="mobile-menu__link">
+                <span>01</span> Home
+            </a>
+            <a href="../about.html" class="mobile-menu__link">
+                <span>02</span> About
+            </a>
+            <a href="../services.html" class="mobile-menu__link">
+                <span>03</span> Services
+            </a>
+            <a href="../projects.html" class="mobile-menu__link">
+                <span>04</span> Projects
+            </a>
+            <a href="../team.html" class="mobile-menu__link">
+                <span>05</span> Team
+            </a>
+            <a href="../testimonials.html" class="mobile-menu__link">
+                <span>06</span> Testimonials
+            </a>
+            <a href="../contact.html" class="mobile-menu__link">
+                <span>07</span> Contact
+            </a>
+        </nav>
+
+        <div class="mobile-menu__footer">
+            <p>Mavix Solutions</p>
+        </div>
+    </div>
+
+    <main id="main">
+
+        <!-- Page Hero -->
+        <section class="page-hero">
+            <canvas class="page-hero__canvas" id="pageCanvas" data-shape="rings"></canvas>
+
+            <div class="container page-hero__content">
+
+                <div class="breadcrumb">
+                    <a href="../index.html">Home</a>
+                    <span>/</span>
+                    <a href="../services.html">Services</a>
+                    <span>/</span>
+                    <span>SEO</span>
+                </div>
+
+                <span class="eyebrow">SEARCH ENGINE OPTIMIZATION</span>
+
+                <h1 class="page-hero__title">
+                    <span class="line">
+                        <span class="line__inner">Improve Your</span>
+                    </span>
+                    <span class="line">
+                        <span class="line__inner text-gradient">Search Visibility</span>
+                    </span>
+                    <span class="line">
+                        <span class="line__inner">Grow Organically</span>
+                    </span>
+                </h1>
+
+                <p class="page-hero__subtitle">
+                    Better rankings. More visibility. Stronger online presence.
+                </p>
+
+                <p class="page-hero__text">
+                    We help businesses improve their search engine visibility
+                    through effective SEO strategies, technical improvements
+                    and quality content optimization.
+                </p>
+
+                <div class="hero__buttons">
+                    <a href="../contact.html" class="btn btn--primary">
+                        Improve Your Rankings
+                    </a>
+                    <a href="#our-services" class="btn btn--ghost btn--lg">
+                        Explore SEO Services
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- About SEO -->
+        <section class="section">
+            <div class="container split">
+
+                <div>
+                    <span class="eyebrow">ABOUT SEO</span>
+                    <h2 class="section__title">
+                        Help Your Website Get <span class="text-gradient">Found Online</span>
+                    </h2>
+                </div>
+
+                <div class="section__text">
+                    <p>
+                        Search Engine Optimization (SEO) is the process of improving
+                        a website so that it can appear more prominently in relevant
+                        search engine results.
+                    </p>
+
+                    <p>
+                        At Mavix Solutions, we focus on improving website structure,
+                        content quality, technical performance and search relevance.
+                        Our goal is to help businesses attract relevant organic
+                        traffic and build long-term online visibility.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SEO Services -->
+        <section class="section services" id="our-services">
+            <div class="container">
+
+                <div class="section__head">
+                    <span class="eyebrow">WHAT WE OFFER</span>
+                    <h2 class="section__title">
+                        Our SEO <span class="text-gradient">Services</span>
+                    </h2>
+                    <p class="section__text">
+                        Practical SEO solutions designed to improve your website's
+                        search visibility and organic performance.
+                    </p>
+                </div>
+
+                <div class="grid-3">
+
+                    <article class="glass-card feature-card" data-reveal data-tilt>
+                        <span class="feature-card__num">01</span>
+                        <h3>Keyword Research</h3>
+                        <p>
+                            Identify relevant search terms and keywords that
+                            your target audience uses to find products and services
+                            like yours.
+                        </p>
+                    </article>
+
+                    <article class="glass-card feature-card" data-reveal data-tilt>
+                        <span class="feature-card__num">02</span>
+                        <h3>On-Page SEO</h3>
+                        <p>
+                            Optimize page titles, headings, meta descriptions,
+                            content and internal links to improve search relevance.
+                        </p>
+                    </article>
+
+                    <article class="glass-card feature-card" data-reveal data-tilt>
+                        <span class="feature-card__num">03</span>
+                        <h3>Technical SEO</h3>
+                        <p>
+                            Improve website structure, crawlability, indexing,
+                            mobile usability and technical performance.
+                        </p>
+                    </article>
+
+                    <article class="glass-card feature-card" data-reveal data-tilt>
+                        <span class="feature-card__num">04</span>
+                        <h3>Off-Page SEO</h3>
+                        <p>
+                            Strengthen your website's authority through
+                            relevant link-building strategies and online presence.
+                        </p>
+                    </article>
+
+                    <article class="glass-card feature-card" data-reveal data-tilt>
+                        <span class="feature-card__num">05</span>
+                        <h3>Local SEO</h3>
+                        <p>
+                            Improve local search visibility and help nearby
+                            customers discover your business online.
+                        </p>
+                    </article>
+
+                    <article class="glass-card feature-card" data-reveal data-tilt>
+                        <span class="feature-card__num">06</span>
+                        <h3>SEO Audits & Reporting</h3>
+                        <p>
+                            Analyze website performance, identify SEO issues
+                            and track important search visibility improvements.
+                        </p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- SEO Tools -->
+        <section class="section expertise">
+            <div class="container">
+
+                <div class="section__head">
+                    <span class="eyebrow">TOOLS & TECHNOLOGIES</span>
+                    <h2 class="section__title">
+                        SEO Tools We <span class="text-gradient">Work With</span>
+                    </h2>
+                    <p class="section__text">
+                        We use established SEO tools to research keywords,
+                        analyze websites and monitor search performance.
+                    </p>
+                </div>
+
+                <div class="grid-4">
+
+                    <article class="expertise-item" data-reveal>
+                        <h3>Google Search Console</h3>
+                    </article>
+
+                    <article class="expertise-item" data-reveal>
+                        <h3>Google Analytics</h3>
+                    </article>
+
+                    <article class="expertise-item" data-reveal>
+                        <h3>Ahrefs</h3>
+                    </article>
+
+                    <article class="expertise-item" data-reveal>
+                        <h3>SEMrush</h3>
+                    </article>
+
+                    <article class="expertise-item" data-reveal>
+                        <h3>Yoast SEO</h3>
+                    </article>
+
+                    <article class="expertise-item" data-reveal>
+                        <h3>Rank Math</h3>
+                    </article>
+
+                    <article class="expertise-item" data-reveal>
+                        <h3>Screaming Frog</h3>
+                    </article>
+
+                    <article class="expertise-item" data-reveal>
+                        <h3>Google Keyword Planner</h3>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- SEO Process -->
+        <section class="section">
+            <div class="container">
+
+                <div class="section__head">
+                    <span class="eyebrow">HOW WE WORK</span>
+                    <h2 class="section__title">
+                        Our SEO <span class="text-gradient">Process</span>
+                    </h2>
+                    <p class="section__text">
+                        A structured approach to understanding, improving
+                        and monitoring your website's search performance.
+                    </p>
+                </div>
+
+                <div class="process__list">
+
+                    <article class="process-step" data-reveal>
+                        <span class="process-step__num">01</span>
+                        <div>
+                            <h3 class="process-step__title">Website SEO Audit</h3>
+                            <p>
+                                We analyze your website to identify technical
+                                issues, content gaps and opportunities for improvement.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="process-step" data-reveal>
+                        <span class="process-step__num">02</span>
+                        <div>
+                            <h3 class="process-step__title">Keyword Research & Strategy</h3>
+                            <p>
+                                We research relevant keywords and prepare an SEO
+                                strategy based on your business and target audience.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="process-step" data-reveal>
+                        <span class="process-step__num">03</span>
+                        <div>
+                            <h3 class="process-step__title">SEO Implementation</h3>
+                            <p>
+                                We improve website content, page structure,
+                                technical elements and other important SEO factors.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="process-step" data-reveal>
+                        <span class="process-step__num">04</span>
+                        <div>
+                            <h3 class="process-step__title">Monitoring & Optimization</h3>
+                            <p>
+                                We monitor search performance, review results
+                                and identify further opportunities for improvement.
+                            </p>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="section cta">
+            <div class="container">
+
+                <div class="cta__box">
+                    <canvas class="cta__canvas"></canvas>
+
+                    <div class="cta__content">
+                        <span class="eyebrow">LET'S IMPROVE YOUR VISIBILITY</span>
+
+                        <h2 class="cta__title">
+                            Ready to Grow Your Website with SEO?
+                        </h2>
+
+                        <p class="cta__text">
+                            Tell us about your website and business goals.
+                            We will help you explore the right SEO strategy
+                            to improve your online visibility.
+                        </p>
+
+                        <div class="cta__buttons">
+                            <a href="../contact.html" class="btn btn--primary">
+                                Start a Project
+                            </a>
+                            <a href="https://wa.me/923119765839"
+                                class="btn btn--ghost btn--lg" target="_blank"
+                                rel="noopener noreferrer">
+                                WhatsApp Us
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+
+            <div class="footer__top">
+
+                <div class="footer__col">
+                    <a href="../index.html" class="footer__logo">
+                        <img src="../assets/images/logo.png" alt="Mavix Solutions">
+                    </a>
+
+                    <p class="footer__tagline">
+                        Build. Innovate. Grow.
+                    </p>
+
+                    <p class="footer__desc">
+                        We create digital experiences and intelligent solutions
+                        that help businesses move forward.
+                    </p>
+                </div>
+
+                <div class="footer__col">
+                    <h3 class="footer__heading">Quick Links</h3>
+                    <ul>
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="../about.html">About</a></li>
+                        <li><a href="../services.html">Services</a></li>
+                        <li><a href="../projects.html">Projects</a></li>
+                        <li><a href="../contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__col">
+          <h4 class="footer__heading">Services</h4>
+          <ul>
+            <li><a href="web-development.html">Web Development</a></li>
+            <li><a href="mobile-app-development.html">Mobile Apps</a></li>
+            
+            <li><a href="ai-automation.html">AI Automation</a></li>
+            <li><a href="ai-integrations.html">AI Integrations</a></li>
+            <li><a href="digital-marketing.html">Digital Marketing</a></li>
+            <li><a href="seo.html">SEO</a></li>
+            
+            
+            <li><a href="branding-design.html">Branding &amp; Design</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col footer__col--contact">
+          <h4 class="footer__heading">Get in Touch</h4>
+          <ul>
+            <li>
+    Email address:
+    <a href="mailto:infomavixsolutions@gmail.com">
+        infomavixsolutions@gmail.com
+    </a>
+</li>
+
+<li>
+    Whatsapp:
+    <a href="https://wa.me/923119765839" target="_blank" rel="noopener noreferrer">
+        +92 311 9765839
+    </a>
+    
+</li>
+
+<li>Country: Pakistan</li>
+          </ul>
+
+          <form class="newsletter" id="newsletterForm" novalidate>
+            <label for="newsletterEmail" class="newsletter__label">Stay in the loop.</label>
+            <p class="newsletter__text">Occasional insights on design, technology, and digital growth.</p>
+            <div class="newsletter__field">
+              <input type="email" id="newsletterEmail" name="email" placeholder="Your email address" required />
+              <button type="submit" class="btn btn--primary btn--sm"><span>Subscribe</span></button>
+            </div>
+            
+          </form>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>© 2026 Mavix Solutions. All rights reserved.</p>
+        <ul class="footer__social" aria-label="Social media">
+          <li><a href="#" aria-label="LinkedIn">LinkedIn</a></li>
+          <li><a href="https://www.instagram.com/mavix_solutions?knvt=MTBhcG1kOXU4d2VuYQ==" aria-label="Instagram">Instagram</a></li>
+          <li><a href="https://www.facebook.com/share/1GQyuVyqD3/" aria-label="Facebook">Facebook</a></li>
+          <li><a href="#" aria-label="X">X</a></li>
+        </ul>
+        <button class="back-top" id="backTop" type="button" aria-label="Back to top">↑</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================= SCRIPTS ========================= -->
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+  <script defer src="../js/animations.js"></script>
+  <script defer src="../js/main.js"></script>
+  <script defer src="../js/motion.js"></script>
+
+  <!-- Mavix Chatbot Widget -->
+<div class="mavix-chat-widget">
+
+    <button class="mavix-chat-toggle" id="mavixChatToggle">
+        <span>✦</span> Chat with us
+    </button>
+
+    <div class="mavix-chat-window" id="mavixChatWindow">
+
+        <iframe
+            src="../chatbot/chatbot.html"
+            title="Mavix AI Assistant"
+        ></iframe>
+
+    </div>
+
+</div>
+
+<script>
+    const chatToggle = document.getElementById("mavixChatToggle");
+    const chatWindow = document.getElementById("mavixChatWindow");
+
+    chatToggle.addEventListener("click", function () {
+        chatWindow.classList.toggle("active");
+    });
+
+    window.addEventListener("message", function (event) {
+        if (event.origin !== window.location.origin) return;
+
+        if (event.data === "mavix-chat-close") {
+            chatWindow.classList.remove("active");
+        }
+    });
+</script>
+  
+</body>
+</html>

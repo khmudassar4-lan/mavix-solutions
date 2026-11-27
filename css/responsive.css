@@ -1,0 +1,86 @@
+/* ==========================================================================
+   MAVIX SOLUTIONS - RESPONSIVE
+   ========================================================================== */
+
+/* ---------- Large tablets / small laptops ---------- */
+@media (max-width: 1100px) {
+  :root { --header-h: 72px; }
+
+  .nav { display: none; }
+  .burger { display: block; }
+  .header__cta { display: none; }
+
+  .footer__top { grid-template-columns: 1fr 1fr; }
+  .expertise__grid { grid-template-columns: repeat(2, 1fr); }
+  .grid-4 { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* ---------- Tablets ---------- */
+@media (max-width: 900px) {
+  .about__grid,
+  .split,
+  .contact-grid { grid-template-columns: 1fr; }
+
+  .services__grid,
+  .why__grid,
+  .projects__grid,
+  .testimonials__grid,
+  .grid-3 { grid-template-columns: repeat(2, 1fr); }
+
+  .process__list { grid-template-columns: repeat(2, 1fr); }
+
+  .hero__canvas,
+  .page-hero__canvas,
+  .cta__canvas { opacity: 0.6; }
+
+  .hero__content > *,
+  .page-hero__content > * { max-width: 100%; }
+
+  .about__card { max-width: 440px; }
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 640px) {
+  .services__grid,
+  .why__grid,
+  .projects__grid,
+  .testimonials__grid,
+  .process__list,
+  .grid-2,
+  .grid-3,
+  .grid-4,
+  .expertise__grid,
+  .form__row { grid-template-columns: 1fr; }
+
+  .hero { padding-bottom: 5rem; }
+  .hero__buttons,
+  .cta__buttons { flex-direction: column; align-items: stretch; }
+  .hero__buttons .btn,
+  .cta__buttons .btn { width: 100%; }
+  .hero__scroll { display: none; }
+
+  .hero__canvas,
+  .page-hero__canvas,
+  .cta__canvas { opacity: 0.45; }
+
+  .trust-strip { grid-template-columns: 1fr; }
+  .trust-strip__item + .trust-strip__item { border-left: none; border-top: 1px dashed var(--border-strong); }
+
+  .footer__top { grid-template-columns: 1fr; }
+  .footer__bottom { flex-direction: column; align-items: flex-start; }
+
+  .header__logo::after { font-size: 0.95rem; letter-spacing: 0.18em; }
+  .service-card { min-height: 0; }
+}
+
+/* ---------- Small phones ---------- */
+@media (max-width: 380px) {
+  .header__logo img { width: 84px; }
+  .header__logo::after { display: none; }
+  .btn--lg { padding: 1rem 1.5rem; }
+}
+
+/* ---------- Touch devices: no custom cursor ---------- */
+@media (hover: none), (pointer: coarse) {
+  .cursor { display: none; }
+}

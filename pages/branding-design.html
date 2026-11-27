@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Branding & Graphic Design Services | Mavix Solutions</title>
+
+    <meta name="description"
+        content="Mavix Solutions provides branding and graphic design services, including logo design, brand identity, social media graphics and marketing materials.">
+
+    <meta name="theme-color" content="#101124">
+
+    <script>
+        if (sessionStorage.getItem("mavix-nav")) {
+            document.documentElement.classList.add("is-transitioning");
+        }
+    </script>
+
+    <link rel="icon" type="image/png" href="../assets/images/logo.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/animations.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+
+<body class="page-web-development">
+
+    <!-- Preloader -->
+    <div class="preloader" id="preloader" aria-hidden="true">
+        <div class="preloader__inner">
+            <img src="../assets/images/logo.png" alt="" class="preloader__logo">
+            <div class="preloader__bar">
+                <span class="preloader__bar-fill" id="preloaderFill"></span>
+            </div>
+            <p class="preloader__text">Loading experience</p>
+        </div>
+    </div>
+
+    <!-- Page Transition -->
+    <div class="page-transition" id="pageTransition" aria-hidden="true">
+        <span class="page-transition__panel"></span>
+        <span class="page-transition__panel"></span>
+        <span class="page-transition__panel"></span>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor" id="cursor" aria-hidden="true">
+        <span class="cursor__dot"></span>
+        <span class="cursor__ring"></span>
+    </div>
+
+    <a href="#main" class="skip-link">Skip to content</a>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container header__inner">
+
+            <a href="../index.html" class="header__logo" aria-label="Mavix Solutions Home">
+                <img src="../assets/images/logo.png" alt="Mavix Solutions">
+            </a>
+
+            <nav class="nav" id="nav" aria-label="Main navigation">
+                <ul class="nav__list">
+                    <li><a href="../index.html" class="nav__link">Home</a></li>
+                    <li><a href="../about.html" class="nav__link">About</a></li>
+
+                    <li class="nav__item--dropdown">
+                        <a href="../services.html" class="nav__link">Services</a>
+                        <ul class="nav__dropdown">
+                            <li><a href="web-development.html">Web Development</a></li>
+                            <li><a href="mobile-app-development.html">Mobile Apps</a></li>
+                            <li><a href="ai-automation.html">AI Automation</a></li>
+                            <li><a href="ai-integrations.html">AI Integrations</a></li>
+                            <li><a href="digital-marketing.html">Digital Marketing</a></li>
+                            <li><a href="seo.html">SEO</a></li>
+                            <li><a href="branding-design.html">Branding &amp; Design</a></li>
+                        </ul>
+                    </li>
+
+                    <li><a href="../projects.html" class="nav__link">Projects</a></li>
+                    <li><a href="../team.html" class="nav__link">Team</a></li>
+                    <li><a href="../testimonials.html" class="nav__link">Testimonials</a></li>
+                    <li><a href="../contact.html" class="nav__link">Contact Us</a></li>
+                </ul>
+            </nav>
+
+            <div class="header__actions">
+                <a href="../contact.html" class="btn btn--primary btn--sm header__cta">
+                    Let's Talk
+                </a>
+
+                <button class="burger" id="burger" aria-label="Open menu"
+                    aria-controls="mobileMenu" aria-expanded="false">
+                    <span class="burger__line"></span>
+                    <span class="burger__line"></span>
+                    <span class="burger__line"></span>
+                </button>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <nav class="mobile-menu__nav">
+            <a href="../index.html" class="mobile-menu__link">
+                <span>01</span> Home
+            </a>
+            <a href="../about.html" class="mobile-menu__link">
+                <span>02</span> About
+            </a>
+            <a href="../services.html" class="mobile-menu__link">
+                <span>03</span> Services
+            </a>
+            <a href="../projects.html" class="mobile-menu__link">
+                <span>04</span> Projects
+            </a>
+            <a href="../team.html" class="mobile-menu__link">
+                <span>05</span> Team
+            </a>
+            <a href="../testimonials.html" class="mobile-menu__link">
+                <span>06</span> Testimonials
+            </a>
+            <a href="../contact.html" class="mobile-menu__link">
+                <span>07</span> Contact
+            </a>
+        </nav>
+
+        <div class="mobile-menu__footer">
+            <p>Mavix Solutions</p>
+        </div>
+    </div>
+
+    <main id="main">
+
+        <!-- Page Hero -->
+        <section class="page-hero">
+            <canvas class="page-hero__canvas" id="pageCanvas" data-shape="rings"></canvas>
+
+            <div class="container page-hero__content">
+
+                <div class="breadcrumb">
+                    <a href="../index.html">Home</a>
+                    <span>/</span>
+                    <a href="../services.html">Services</a>
+                    <span>/</span>
+                    <span>Branding & Design</span>
+                </div>
+
+                <span class="eyebrow">CREATIVE BRAND EXPERIENCES</span>
+
+                <h1 class="page-hero__title">
+                    <span class="line">
+                        <span class="line__inner">Build Your</span>
+                    </span>
+                    <span class="line">
+                        <span class="line__inner text-gradient">Brand Identity</span>
+                    </span>
+                    <span class="line">
+                        <span class="line__inner">Stand Out Visually</span>
+                    </span>
+                </h1>
+
+                <p class="page-hero__subtitle">
+                    Creative design. Strong identity. Memorable brands.
+                </p>
+
+                <p class="page-hero__text">
+                    We create meaningful visual identities and professional
+                    graphic designs that help businesses communicate their
+                    brand message and make a lasting impression.
+                </p>
+
+                <div class="hero__buttons">
+                    <a href="../contact.html" class="btn btn--primary">
+                        Build Your Brand
+                    </a>
+                    <a href="#our-services" class="btn btn--ghost btn--lg">
+                        Explore Design Services
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- About Branding -->
+        <section class="section">
+            <div class="container split">
+
+                <div>
+                    <span class="eyebrow">ABOUT BRANDING & DESIGN</span>
+                    <h2 class="section__title">
+                        Give Your Business a <span class="text-gradient">Distinct Identity</span>
+                    </h2>
+                </div>
+
+                <div class="section__text">
+                    <p>
+                        Branding is more than just a logo. It is the visual identity,
+                        personality and overall impression that people associate
+                        with your business.
+                    </p>
+
+                    <p>
+                        At Mavix Solutions, we create consistent and professional
+                        brand identities through thoughtful design, visual elements
+                        and creative graphics. Our aim is to help your business
+                        look recognizable and communicate with confidence.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Branding Services -->
+        <section class="section services" id="our-services">
+            <div class="container">
+
+                <div class="section__head">
+                    <span class="eyebrow">WHAT WE OFFER</span>
+                    <h2 class="section__title">
+                        Our Branding & Design <span class="text-gradient">Services</span>
+                    </h2>
+                    <p class="section__text">
+                        Creative design solutions to build a consistent,
+                        professional and recognizable brand.
+                    </p>
+                </div>
+
+                <div class="grid-3">
+
+                    <article class="glass-card feature-card" data-reveal data-tilt>
+                        <span class="feature-card__num">01</span>
+                        <h3>Logo Design</h3>
+                        <p>
+                            Create a unique and professional logo that represents
+                            your business identity and makes your brand recognizable.
+                        </p>
+                    </article>
+
+                    <article class="glass-card feature-card" data-reveal data-tilt>
+                        <span class="feature-card__num">02</span>
+                        <h3>Brand Identity Design</h3>
+                        <p>
+                            Develop a consistent visual identity using colors,
+                            typography and design elements that reflect your brand.
+                        </p>
+                    </article>
+
+                    <article class="glass-card feature-card" data-reveal data-tilt>
+                        <span class="feature-card__num">03</span>
+                        <h3>Social Media Graphics</h3>
+                        <p>
+                            Design attractive social media posts, banners,
+                            promotional graphics and creative content for your platforms.
+                        </p>
+                    </article>
+
+                    <article class="glass-card feature-card" data-reveal data-tilt>
+                        <span class="feature-card__num">04</span>
+                        <h3>Marketing Materials</h3>
+                        <p>
+                            Create professional brochures, flyers, business cards
+                            and promotional designs for your marketing needs.
+                        </p>
+                    </article>
+
+                    <article class="glass-card feature-card" data-reveal data-tilt>
+                        <span class="feature-card__num">05</span>
+                        <h3>Banner & Cover Design</h3>
+                        <p>
+                            Design professional website banners, social media covers
+                            and digital graphics that match your brand identity.
+                        </p>
+                    </article>
+
+                    <article class="glass-card feature-card" data-reveal data-tilt>
+                        <span class="feature-card__num">06</span>
+                        <h3>Brand Guidelines</h3>
+                        <p>
+                            Establish visual guidelines for colors, fonts, logos
+                            and design usage to maintain consistency across platforms.
+                        </p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Design Tools -->
+        <section class="section expertise">
+            <div class="container">
+
+                <div class="section__head">
+                    <span class="eyebrow">OUR CREATIVE TOOLKIT</span>
+                    <h2 class="section__title">
+                        Design Tools & <span class="text-gradient">Technologies</span>
+                    </h2>
+                    <p class="section__text">
+                        We use modern creative tools to produce professional
+                        graphics and visual brand experiences.
+                    </p>
+                </div>
+
+                <div class="grid-4">
+
+                    <article class="expertise-item" data-reveal>
+                        <h3>Adobe Photoshop</h3>
+                    </article>
+
+                    <article class="expertise-item" data-reveal>
+                        <h3>Adobe Illustrator</h3>
+                    </article>
+
+                    <article class="expertise-item" data-reveal>
+                        <h3>Canva</h3>
+                    </article>
+
+                    <article class="expertise-item" data-reveal>
+                        <h3>Figma</h3>
+                    </article>
+
+                    <article class="expertise-item" data-reveal>
+                        <h3>Adobe InDesign</h3>
+                    </article>
+
+                    <article class="expertise-item" data-reveal>
+                        <h3>Adobe Express</h3>
+                    </article>
+
+                    <article class="expertise-item" data-reveal>
+                        <h3>Typography</h3>
+                    </article>
+
+                    <article class="expertise-item" data-reveal>
+                        <h3>Visual Design</h3>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Design Process -->
+        <section class="section">
+            <div class="container">
+
+                <div class="section__head">
+                    <span class="eyebrow">HOW WE WORK</span>
+                    <h2 class="section__title">
+                        Our Creative <span class="text-gradient">Process</span>
+                    </h2>
+                    <p class="section__text">
+                        A clear creative process to transform your ideas
+                        into a consistent and professional brand identity.
+                    </p>
+                </div>
+
+                <div class="process__list">
+
+                    <article class="process-step" data-reveal>
+                        <span class="process-step__num">01</span>
+                        <div>
+                            <h3 class="process-step__title">Understanding Your Brand</h3>
+                            <p>
+                                We learn about your business, audience, values
+                                and design preferences before starting the project.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="process-step" data-reveal>
+                        <span class="process-step__num">02</span>
+                        <div>
+                            <h3 class="process-step__title">Concept & Creative Direction</h3>
+                            <p>
+                                We explore design ideas, visual styles, colors
+                                and typography that suit your brand identity.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="process-step" data-reveal>
+                        <span class="process-step__num">03</span>
+                        <div>
+                            <h3 class="process-step__title">Design & Development</h3>
+                            <p>
+                                We create the required logos, graphics and
+                                branding materials according to the agreed direction.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="process-step" data-reveal>
+                        <span class="process-step__num">04</span>
+                        <div>
+                            <h3 class="process-step__title">Review & Final Delivery</h3>
+                            <p>
+                                We review the designs, make agreed refinements
+                                and prepare the final files for your use.
+                            </p>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="section cta">
+            <div class="container">
+
+                <div class="cta__box">
+                    <canvas class="cta__canvas"></canvas>
+
+                    <div class="cta__content">
+                        <span class="eyebrow">LET'S CREATE SOMETHING UNIQUE</span>
+
+                        <h2 class="cta__title">
+                            Ready to Build a Memorable Brand?
+                        </h2>
+
+                        <p class="cta__text">
+                            Tell us about your business and creative ideas.
+                            We will help you develop a professional visual
+                            identity that represents your brand.
+                        </p>
+
+                        <div class="cta__buttons">
+                            <a href="../contact.html" class="btn btn--primary">
+                                Start a Project
+                            </a>
+                            <a href="https://wa.me/923119765839"
+                                class="btn btn--ghost btn--lg" target="_blank"
+                                rel="noopener noreferrer">
+                                WhatsApp Us
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+
+            <div class="footer__top">
+
+                <div class="footer__col">
+                    <a href="../index.html" class="footer__logo">
+                        <img src="../assets/images/logo.png" alt="Mavix Solutions">
+                    </a>
+
+                    <p class="footer__tagline">
+                        Build. Innovate. Grow.
+                    </p>
+
+                    <p class="footer__desc">
+                        We create digital experiences and intelligent solutions
+                        that help businesses move forward.
+                    </p>
+                </div>
+
+                <div class="footer__col">
+                    <h3 class="footer__heading">Quick Links</h3>
+                    <ul>
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="../about.html">About</a></li>
+                        <li><a href="../services.html">Services</a></li>
+                        <li><a href="../projects.html">Projects</a></li>
+                        <li><a href="../contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__col">
+          <h4 class="footer__heading">Services</h4>
+          <ul>
+            <li><a href="web-development.html">Web Development</a></li>
+            <li><a href="mobile-app-development.html">Mobile Apps</a></li>
+            
+            <li><a href="ai-automation.html">AI Automation</a></li>
+            <li><a href="ai-integrations.html">AI Integrations</a></li>
+            <li><a href="digital-marketing.html">Digital Marketing</a></li>
+            <li><a href="seo.html">SEO</a></li>
+            
+            
+            <li><a href="branding-design.html">Branding &amp; Design</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col footer__col--contact">
+          <h4 class="footer__heading">Get in Touch</h4>
+          <ul>
+            <li>
+    Email address:
+    <a href="mailto:infomavixsolutions@gmail.com">
+        infomavixsolutions@gmail.com
+    </a>
+</li>
+
+<li>
+    Whatsapp:
+    <a href="https://wa.me/923119765839" target="_blank" rel="noopener noreferrer">
+        +92 311 9765839
+    </a>
+    
+</li>
+
+<li>Country: Pakistan</li>
+          </ul>
+
+          <form class="newsletter" id="newsletterForm" novalidate>
+            <label for="newsletterEmail" class="newsletter__label">Stay in the loop.</label>
+            <p class="newsletter__text">Occasional insights on design, technology, and digital growth.</p>
+            <div class="newsletter__field">
+              <input type="email" id="newsletterEmail" name="email" placeholder="Your email address" required />
+              <button type="submit" class="btn btn--primary btn--sm"><span>Subscribe</span></button>
+            </div>
+            
+          </form>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>© 2026 Mavix Solutions. All rights reserved.</p>
+        <ul class="footer__social" aria-label="Social media">
+          <li><a href="#" aria-label="LinkedIn">LinkedIn</a></li>
+          <li><a href="https://www.instagram.com/mavix_solutions?knvt=MTBhcG1kOXU4d2VuYQ==" aria-label="Instagram">Instagram</a></li>
+          <li><a href="https://www.facebook.com/share/1GQyuVyqD3/" aria-label="Facebook">Facebook</a></li>
+          <li><a href="#" aria-label="X">X</a></li>
+        </ul>
+        <button class="back-top" id="backTop" type="button" aria-label="Back to top">↑</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================= SCRIPTS ========================= -->
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+  <script defer src="../js/animations.js"></script>
+  <script defer src="../js/main.js"></script>
+  <script defer src="../js/motion.js"></script>
+
+  <!-- Mavix Chatbot Widget -->
+<div class="mavix-chat-widget">
+
+    <button class="mavix-chat-toggle" id="mavixChatToggle">
+        <span>✦</span> Chat with us
+    </button>
+
+    <div class="mavix-chat-window" id="mavixChatWindow">
+
+        <iframe
+            src="../chatbot/chatbot.html"
+            title="Mavix AI Assistant"
+        ></iframe>
+
+    </div>
+
+</div>
+
+<script>
+    const chatToggle = document.getElementById("mavixChatToggle");
+    const chatWindow = document.getElementById("mavixChatWindow");
+
+    chatToggle.addEventListener("click", function () {
+        chatWindow.classList.toggle("active");
+    });
+
+    window.addEventListener("message", function (event) {
+        if (event.origin !== window.location.origin) return;
+
+        if (event.data === "mavix-chat-close") {
+            chatWindow.classList.remove("active");
+        }
+    });
+</script>
+  
+</body>
+</html>

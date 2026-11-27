@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mavix Solutions | Web, App, AI &amp; Digital Growth Agency</title>
+  <meta name="description" content="Mavix Solutions builds websites, apps, AI automations, and digital brands for ambitious businesses. Design, technology, and strategy under one roof." />
+
+
+<!-- Open Graph Meta Tags (Facebook, WhatsApp, LinkedIn) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mavix Solutions">
+<meta property="og:title" content="Mavix Solutions | Professional Digital Solutions">
+<meta property="og:description" content="We help businesses grow with professional web development, mobile app development, AI automation, digital marketing, SEO and creative design services.">
+<meta property="og:image" content="https://YOUR-DOMAIN.vercel.app/assets/images/logo.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://YOUR-DOMAIN.vercel.app/">
+
+<!-- Twitter / X Preview -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mavix Solutions | Professional Digital Solutions">
+<meta name="twitter:description" content="Professional digital solutions to help your business grow.">
+<meta name="twitter:image" content="https://YOUR-DOMAIN.vercel.app/assets/images/logo.png">
+
+
+  <meta name="theme-color" content="#101124" />
+
+  <link rel="icon" type="image/png" href="assets/images/logo.png" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+
+<body class="page-home">
+
+  <!-- Preloader -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__inner">
+      <img src="assets/images/logo.png" alt="" class="preloader__logo" />
+      <div class="preloader__bar"><span class="preloader__bar-fill" id="preloaderFill"></span></div>
+      <p class="preloader__text">Loading experience</p>
+    </div>
+  </div>
+
+  <!-- Page transition overlay -->
+  <div class="page-transition" id="pageTransition" aria-hidden="true">
+    <span class="page-transition__panel"></span>
+    <span class="page-transition__panel"></span>
+    <span class="page-transition__panel"></span>
+  </div>
+
+  <!-- Custom cursor (desktop only) -->
+  <div class="cursor" id="cursor" aria-hidden="true">
+    <span class="cursor__dot"></span>
+    <span class="cursor__ring"></span>
+  </div>
+
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ========================= HEADER ========================= -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="index.html" class="header__logo" aria-label="Mavix Solutions home">
+        <img src="assets/images/logo.png" alt="Mavix Solutions" />
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Main navigation">
+        <ul class="nav__list">
+          <li><a href="index.html" class="nav__link is-active" aria-current="page">Home</a></li>
+          <li><a href="about.html" class="nav__link">About</a></li>
+          <li class="nav__item--dropdown">
+            <a href="services.html" class="nav__link">Services</a>
+            <ul class="nav__dropdown">
+              <li><a href="pages/web-development.html">Web Development</a></li>
+            <li><a href="pages/mobile-app-development.html">Mobile Apps</a></li>
+            
+            <li><a href="pages/ai-automation.html">AI Automation</a></li>
+            <li><a href="pages/ai-integrations.html">AI Integrations</a></li>
+            <li><a href="pages/digital-marketing.html">Digital Marketing</a></li>
+            <li><a href="pages/seo.html">SEO</a></li>
+            
+            
+            <li><a href="pages/branding-design.html">Branding &amp; Design</a></li>
+            </ul>
+          </li>
+          <li><a href="projects.html" class="nav__link">Projects</a></li>
+          
+          <li><a href="team.html" class="nav__link">Team</a></li>
+          <li><a href="testimonials.html" class="nav__link">Testimonials</a></li>
+
+          <li><a href="contact.html" class="nav__link">Contact Us</a></li>
+          
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <a href="contact.html" class="btn btn--primary btn--sm header__cta"><span>Let's Talk</span></a>
+        <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+          <span class="burger__line"></span>
+          <span class="burger__line"></span>
+          <span class="burger__line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav class="mobile-menu__nav" aria-label="Mobile navigation">
+      <a href="index.html" class="mobile-menu__link is-active"><span>01</span>Home</a>
+      <a href="about.html" class="mobile-menu__link"><span>02</span>About</a>
+      <a href="services.html" class="mobile-menu__link"><span>03</span>Services</a>
+      <a href="projects.html" class="mobile-menu__link"><span>04</span>Projects</a>
+      
+      <a href="team.html" class="mobile-menu__link"><span>05</span>Team</a>
+      <a href="testimonials.html" class="mobile-menu__link"><span>06</span>Testimonials</a>
+      <a href="contact.html" class="mobile-menu__link"><span>07</span>Contact</a>
+    </nav>
+    <div class="mobile-menu__footer">
+      <a href="contact.html" class="btn btn--primary"><span>Start Your Project</span></a>
+      <p>Digital solutions, engineered to move.</p>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <!-- ========================= HERO ========================= -->
+    <section class="hero" id="hero">
+      <canvas class="hero__canvas" id="heroCanvas" aria-hidden="true"></canvas>
+      <div class="hero__glow hero__glow--blue" aria-hidden="true"></div>
+      <div class="hero__glow hero__glow--cyan" aria-hidden="true"></div>
+      <div class="hero-bg" aria-hidden="true">
+  <img class="hero-bg__img" src="assets/images/hero.png" alt="" fetchpriority="high" decoding="async">
+  <span class="hero-bg__shine"></span>
+</div>
+
+      <div class="container hero__content">
+        <p class="eyebrow" data-hero-item>Digital Agency</p>
+        <h1 class="hero__title" data-hero-title>
+          <span class="line"><span class="line__inner">Built for</span></span>
+          <span class="line"><span class="line__inner text-gradient">what's next.</span></span>
+        </h1>
+        <p class="hero__subtitle" data-hero-item>
+          Websites, apps, AI, and marketing, designed and built by one team.
+        </p>
+        <p class="hero__text" data-hero-item>
+          Mavix Solutions is a digital agency that helps businesses turn ideas into polished, high-performing products. We combine thoughtful design, clean engineering, and practical AI so your brand looks sharp, works smoothly, and keeps growing.
+        </p>
+        <div class="hero__buttons" data-hero-item>
+          <a href="contact.html" class="btn btn--primary btn--lg"><span>Start Your Project</span></a>
+          <a href="services.html" class="btn btn--ghost btn--lg"><span>Explore Our Services</span></a>
+        </div>
+      </div>
+
+      <div class="hero__scroll" aria-hidden="true">
+        <span>Scroll to explore</span>
+        <i class="hero__scroll-line"></i>
+      </div>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Web Development</span><i></i>
+        <span>Mobile Apps</span><i></i>
+        <span>UI/UX Design</span><i></i>
+        <span>AI Automation</span><i></i>
+        <span>AI Integrations</span><i></i>
+        <span>Digital Marketing</span><i></i>
+        <span>SEO</span><i></i>
+        <span>E-commerce</span><i></i>
+        <span>Social Media</span><i></i>
+        <span>Branding</span><i></i>
+        <span>Web Development</span><i></i>
+        <span>Mobile Apps</span><i></i>
+        <span>UI/UX Design</span><i></i>
+        <span>AI Automation</span><i></i>
+        <span>AI Integrations</span><i></i>
+        <span>Digital Marketing</span><i></i>
+        <span>SEO</span><i></i>
+        <span>E-commerce</span><i></i>
+        <span>Social Media</span><i></i>
+        <span>Branding</span><i></i>
+      </div>
+    </div>
+
+    <!-- ========================= ABOUT ========================= -->
+    <section class="section about" id="about">
+      <div class="container about__grid">
+        <div class="about__text">
+          <p class="eyebrow" data-reveal>Who We Are</p>
+          <h2 class="section__title" data-reveal>A digital partner that thinks like part of your team.</h2>
+          <p class="section__text" data-reveal>
+            Most businesses don't need more tools. They need the right ones, built well and connected sensibly. Mavix Solutions brings design, development, automation, and marketing together so the pieces fit from the start instead of being patched together later.
+          </p>
+          <p class="section__text" data-reveal>
+            We work with startups, growing companies, and established brands. Every project begins with listening: what you want to achieve, who you're speaking to, and what will make the biggest difference. From there, we build with care, communicate openly, and stay with you after launch.
+          </p>
+          <p class="about__line" data-reveal>Clear thinking. Clean execution. Lasting results.</p>
+          <a href="about.html" class="link-arrow" data-reveal>Learn More About Us <span aria-hidden="true">→</span></a>
+        </div>
+
+        <div class="about__visual" data-reveal>
+          <div class="glass-card about__card" data-tilt>
+            <img class="about__img" src="assets/images/about.png" alt="Our team at work" loading="lazy" decoding="async">
+            <div class="about__card-label">
+              <span class="about__card-dot"></span>
+              Design · Code · Automation · Growth
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================= SERVICES ========================= -->
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow" data-reveal>What We Do</p>
+          <h2 class="section__title" data-reveal>Everything your digital presence needs, in one place.</h2>
+          <p class="section__text" data-reveal>
+            From the first sketch to the final launch and beyond, our services cover the full path from idea to impact. Use them together or start with the one you need most.
+          </p>
+        </div>
+
+        <div class="services__grid">
+
+          <a href="pages/web-development.html" class="service-card" data-reveal data-tilt>
+            <span class="service-card__num">01</span>
+            <h3 class="service-card__title">Web Development</h3>
+            <p class="service-card__text">Fast, secure, and scalable websites and web applications built around your goals.</p>
+            <span class="service-card__link">Explore Web Development <i aria-hidden="true">→</i></span>
+          </a>
+
+          <a href="pages/mobile-app-development.html" class="service-card" data-reveal data-tilt>
+            <span class="service-card__num">02</span>
+            <h3 class="service-card__title">Mobile App Development</h3>
+            <p class="service-card__text">Smooth, intuitive apps for iOS and Android that people enjoy using.</p>
+            <span class="service-card__link">Explore Mobile Apps <i aria-hidden="true">→</i></span>
+          </a>
+
+          
+
+          <a href="pages/ai-automation.html" class="service-card" data-reveal data-tilt>
+            <span class="service-card__num">03</span>
+            <h3 class="service-card__title">AI Automation</h3>
+            <p class="service-card__text">Smart workflows that take repetitive work off your team's plate.</p>
+            <span class="service-card__link">Explore AI Automation <i aria-hidden="true">→</i></span>
+          </a>
+
+          <a href="pages/ai-integrations.html" class="service-card" data-reveal data-tilt>
+            <span class="service-card__num">04</span>
+            <h3 class="service-card__title">AI Integrations</h3>
+            <p class="service-card__text">Practical AI features added to your existing products, tools, and systems.</p>
+            <span class="service-card__link">Explore AI Integrations <i aria-hidden="true">→</i></span>
+          </a>
+
+          <a href="pages/digital-marketing.html" class="service-card" data-reveal data-tilt>
+            <span class="service-card__num">05</span>
+            <h3 class="service-card__title">Digital Marketing</h3>
+            <p class="service-card__text">Focused campaigns that reach the right people and give you something to measure.</p>
+            <span class="service-card__link">Explore Digital Marketing <i aria-hidden="true">→</i></span>
+          </a>
+
+          <a href="pages/seo.html" class="service-card" data-reveal data-tilt>
+            <span class="service-card__num">06</span>
+            <h3 class="service-card__title">Search Engine Optimization</h3>
+            <p class="service-card__text">Technical and content-led SEO that helps customers find you when it matters.</p>
+            <span class="service-card__link">Explore SEO <i aria-hidden="true">→</i></span>
+          </a>
+
+          
+
+          
+
+          <a href="pages/branding-design.html" class="service-card" data-reveal data-tilt>
+            <span class="service-card__num">07</span>
+            <h3 class="service-card__title">Branding &amp; Graphic Design</h3>
+            <p class="service-card__text">Visual identities with a clear point of view, from logos to full brand systems.</p>
+            <span class="service-card__link">Explore Branding <i aria-hidden="true">→</i></span>
+          </a>
+
+        </div>
+
+        <div class="section__cta" data-reveal>
+          <a href="services.html" class="btn btn--ghost"><span>View All Services</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================= WHY MAVIX ========================= -->
+    <section class="section why" id="why">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow" data-reveal>Why Mavix</p>
+          <h2 class="section__title" data-reveal>Good work comes from good habits.</h2>
+          <p class="section__text" data-reveal>
+            Clients don't just want a vendor. They want a team that's clear, dependable, and invested. Here is how we try to be that.
+          </p>
+        </div>
+
+        <div class="why__grid">
+          <article class="glass-card why-card" data-reveal data-tilt>
+            <span class="why-card__icon" aria-hidden="true">01</span>
+            <h3 class="why-card__title">One team, one vision</h3>
+            <p>Design, development, and marketing work side by side, so nothing gets lost between departments.</p>
+          </article>
+
+          <article class="glass-card why-card" data-reveal data-tilt>
+            <span class="why-card__icon" aria-hidden="true">02</span>
+            <h3 class="why-card__title">Strategy before pixels</h3>
+            <p>We start by understanding your goals and audience. Every design and technical decision traces back to them.</p>
+          </article>
+
+          <article class="glass-card why-card" data-reveal data-tilt>
+            <span class="why-card__icon" aria-hidden="true">03</span>
+            <h3 class="why-card__title">Premium craft, practical thinking</h3>
+            <p>We care about detail and polish, and we always keep usability, speed, and business value in view.</p>
+          </article>
+
+          <article class="glass-card why-card" data-reveal data-tilt>
+            <span class="why-card__icon" aria-hidden="true">04</span>
+            <h3 class="why-card__title">Honest communication</h3>
+            <p>Clear timelines, plain language, and regular updates. You'll always know where your project stands.</p>
+          </article>
+
+          <article class="glass-card why-card" data-reveal data-tilt>
+            <span class="why-card__icon" aria-hidden="true">05</span>
+            <h3 class="why-card__title">Built to grow with you</h3>
+            <p>Our solutions are structured so you can expand, adapt, and add features without starting over.</p>
+          </article>
+
+          <article class="glass-card why-card" data-reveal data-tilt>
+            <span class="why-card__icon" aria-hidden="true">06</span>
+            <h3 class="why-card__title">Support after launch</h3>
+            <p>Launch is a milestone, not a goodbye. We're here for improvements, maintenance, and next steps.</p>
+          </article>
+        </div>
+
+        <!-- Only use if you have real, verifiable numbers. Otherwise delete this block. -->
+        <div class="trust-strip" data-reveal>
+
+    <div class="trust-strip__item">
+        <strong>10+</strong>
+        <span>Projects delivered</span>
+    </div>
+
+    <div class="trust-strip__item">
+        <strong>2+</strong>
+        <span>Years of experience</span>
+    </div>
+
+    <div class="trust-strip__item">
+        <strong>3+</strong>
+        <span>Countries served</span>
+    </div>
+
+</div>
+      </div>
+    </section>
+
+    <!-- ========================= EXPERTISE ========================= -->
+    <section class="section expertise" id="expertise">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow" data-reveal>Our Expertise</p>
+          <h2 class="section__title" data-reveal>Where design meets technology.</h2>
+          <p class="section__text" data-reveal>
+            Our strength comes from combining creative and technical skills in one team. That means ideas that look good and also work well in the real world.
+          </p>
+        </div>
+
+        <div class="expertise__grid">
+          <div class="expertise-item" data-reveal>
+            <h3 class="expertise-item__title">Build</h3>
+            <p>Web development, mobile apps, and e-commerce platforms, engineered for performance and long-term maintainability.</p>
+          </div>
+          <div class="expertise-item" data-reveal>
+            <h3 class="expertise-item__title">Design</h3>
+            <p>UI/UX design, branding, and graphic design that give your business a consistent, memorable identity.</p>
+          </div>
+          <div class="expertise-item" data-reveal>
+            <h3 class="expertise-item__title">Automate</h3>
+            <p>AI automation and integrations that streamline operations and add useful intelligence to your products.</p>
+          </div>
+          <div class="expertise-item" data-reveal>
+            <h3 class="expertise-item__title">Grow</h3>
+            <p>SEO, digital marketing, and social media management that help the right audience find you and stay engaged.</p>
+          </div>
+        </div>
+
+       
+      </div>
+    </section>
+
+    <!-- ========================= FEATURED PROJECTS ========================= -->
+    
+
+    <!-- ========================= PROCESS ========================= -->
+    <section class="section process" id="process">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow" data-reveal>How We Work</p>
+          <h2 class="section__title" data-reveal>A clear path from first idea to launch.</h2>
+          <p class="section__text" data-reveal>
+            A good process removes guesswork. Our approach keeps projects organized, transparent, and focused on the outcome you care about.
+          </p>
+        </div>
+
+        <ol class="process__list">
+          <li class="process-step" data-reveal>
+            <span class="process-step__num">01</span>
+            <h3 class="process-step__title">Discover</h3>
+            <p>We learn about your business, goals, audience, and challenges. This is where we define what success looks like.</p>
+          </li>
+          <li class="process-step" data-reveal>
+            <span class="process-step__num">02</span>
+            <h3 class="process-step__title">Strategize</h3>
+            <p>We turn what we've learned into a clear plan covering scope, structure, timeline, and priorities.</p>
+          </li>
+          <li class="process-step" data-reveal>
+            <span class="process-step__num">03</span>
+            <h3 class="process-step__title">Design</h3>
+            <p>We shape the look, feel, and flow of your product, and refine it with your feedback before development begins.</p>
+          </li>
+          <li class="process-step" data-reveal>
+            <span class="process-step__num">04</span>
+            <h3 class="process-step__title">Build</h3>
+            <p>Our developers bring the design to life with clean, tested, scalable code.</p>
+          </li>
+          <li class="process-step" data-reveal>
+            <span class="process-step__num">05</span>
+            <h3 class="process-step__title">Launch</h3>
+            <p>We test thoroughly, fine-tune the details, and release your project with confidence.</p>
+          </li>
+          <li class="process-step" data-reveal>
+            <span class="process-step__num">06</span>
+            <h3 class="process-step__title">Support &amp; Grow</h3>
+            <p>We stay available for updates, improvements, and new ideas as your business evolves.</p>
+          </li>
+        </ol>
+
+        <div class="section__cta" data-reveal>
+          
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================= TESTIMONIALS ========================= -->
+    <section class="section testimonials" id="testimonials">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow" data-reveal>Client Voices</p>
+          <h2 class="section__title" data-reveal>What working with us feels like.</h2>
+          <p class="section__text" data-reveal>
+            The best measure of an agency is how its clients feel about the experience. Here is what some of them have shared.
+          </p>
+        </div>
+
+        <div class="testimonials__grid">
+          <figure class="glass-card testimonial" data-reveal data-tilt>
+            <blockquote>"The team understood what we needed and made the whole website development process easy. Communication was clear, and the final website was clean and professional."</blockquote>
+            <figcaption>
+              <strong>Ahmed Raza</strong>
+              <span>Business Owner</span>
+            </figcaption>
+          </figure>
+
+          <figure class="glass-card testimonial" data-reveal data-tilt>
+            <blockquote>"I had a good experience working with Mavix Solutions. They listened to my ideas, suggested improvements, and delivered a design that was easy to navigate."</blockquote>
+            <figcaption>
+              <strong>Usman Ali</strong>
+              <span>Small Business Owner</span>
+            </figcaption>
+          </figure>
+
+          <figure class="glass-card testimonial" data-reveal data-tilt>
+            <blockquote>"What I appreciated most was their communication and willingness to make changes based on our requirements. The overall experience was smooth and professional."</blockquote>
+            <figcaption>
+              <strong>Hassan Malik</strong>
+              <span>Project Manager</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="section__cta" data-reveal>
+          <a href="testimonials.html" class="btn btn--ghost"><span>Read More Testimonials</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================= FINAL CTA ========================= -->
+    <section class="section cta" id="cta">
+      <div class="container">
+        <div class="cta__box" data-reveal>
+          <canvas class="cta__canvas" id="ctaCanvas" aria-hidden="true"></canvas>
+          <div class="cta__content">
+            <h2 class="cta__title">Ready to build something remarkable?</h2>
+            <p class="cta__text">
+              Whether you're starting from scratch or improving what you already have, we'd love to hear about it. Share your idea and we'll help you figure out the best next step, with no pressure and no jargon.
+            </p>
+            <div class="cta__buttons">
+              <a href="contact.html" class="btn btn--primary btn--lg"><span>Start Your Project</span></a>
+              <a href="contact.html#consultation" class="btn btn--ghost btn--lg"><span>Book a Free Consultation</span></a>
+            </div>
+            <p class="cta__micro">
+    Prefer email? Reach us at
+    <a href="mailto:infomavixsolutions@gmail.com">
+        infomavixsolutions@gmail.com
+    </a>
+</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========================= FOOTER ========================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a href="index.html" class="footer__logo" aria-label="Mavix Solutions home">
+            <img src="assets/images/logo.png" alt="Mavix Solutions" />
+          </a>
+          <p class="footer__tagline">Digital solutions, engineered to move.</p>
+          <p class="footer__desc">
+            Mavix Solutions is a digital agency delivering web, mobile, AI, design, and marketing solutions for modern businesses.
+          </p>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__heading">Company</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            
+            <li><a href="team.html">Our Team</a></li>
+            <li><a href="testimonials.html">Testimonials</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__heading">Services</h4>
+          <ul>
+            <li><a href="pages/web-development.html">Web Development</a></li>
+            <li><a href="pages/mobile-app-development.html">Mobile Apps</a></li>
+            
+            <li><a href="pages/ai-automation.html">AI Automation</a></li>
+            <li><a href="pages/ai-integrations.html">AI Integrations</a></li>
+            <li><a href="pages/digital-marketing.html">Digital Marketing</a></li>
+            <li><a href="pages/seo.html">SEO</a></li>
+            
+            
+            <li><a href="pages/branding-design.html">Branding &amp; Design</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col footer__col--contact">
+          <h4 class="footer__heading">Get in Touch</h4>
+          <ul>
+            <li>
+    Email address:
+    <a href="mailto:infomavixsolutions@gmail.com">
+        infomavixsolutions@gmail.com
+    </a>
+</li>
+
+<li>
+    Whatsapp:
+    <a href="https://wa.me/923119765839" target="_blank" rel="noopener noreferrer">
+        +92 311 9765839
+    </a>
+    
+</li>
+
+<li>Country: Pakistan</li>
+          </ul>
+
+          <form class="newsletter" id="newsletterForm" novalidate>
+            <label for="newsletterEmail" class="newsletter__label">Stay in the loop.</label>
+            <p class="newsletter__text">Occasional insights on design, technology, and digital growth.</p>
+            <div class="newsletter__field">
+              <input type="email" id="newsletterEmail" name="email" placeholder="Your email address" required />
+              <button type="submit" class="btn btn--primary btn--sm"><span>Subscribe</span></button>
+            </div>
+            
+          </form>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>© 2026 Mavix Solutions. All rights reserved.</p>
+        <ul class="footer__social" aria-label="Social media">
+          <li><a href="#" aria-label="LinkedIn">LinkedIn</a></li>
+          <li><a href="https://www.instagram.com/mavix_solutions?knvt=MTBhcG1kOXU4d2VuYQ==" aria-label="Instagram">Instagram</a></li>
+          <li><a href="https://www.facebook.com/share/1GQyuVyqD3/" aria-label="Facebook">Facebook</a></li>
+          <li><a href="#" aria-label="X">X</a></li>
+        </ul>
+        <button class="back-top" id="backTop" type="button" aria-label="Back to top">↑</button>
+      </div>
+    </div>
+  </footer>
+ 
+  <!-- ========================= SCRIPTS ========================= -->
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+  <script defer src="js/animations.js"></script>
+  <script defer src="js/main.js"></script>
+  <script defer src="js/motion.js"></script>
+
+  <!-- Mavix Chatbot Widget -->
+<div class="mavix-chat-widget">
+
+    <button class="mavix-chat-toggle" id="mavixChatToggle">
+        <span>✦</span> Chat with us
+    </button>
+
+    <div class="mavix-chat-window" id="mavixChatWindow">
+
+        <iframe
+            src="chatbot/chatbot.html"
+            title="Mavix AI Assistant"
+        ></iframe>
+
+    </div>
+
+</div>
+
+<script>
+    const chatToggle = document.getElementById("mavixChatToggle");
+    const chatWindow = document.getElementById("mavixChatWindow");
+
+    chatToggle.addEventListener("click", function () {
+        chatWindow.classList.toggle("active");
+    });
+
+    window.addEventListener("message", function (event) {
+        if (event.origin !== window.location.origin) return;
+
+        if (event.data === "mavix-chat-close") {
+            chatWindow.classList.remove("active");
+        }
+    });
+</script>
+  
+</body>
+</html>

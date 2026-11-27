@@ -1,0 +1,874 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Automation Services | Mavix Solutions</title>
+
+    <meta name="description"
+        content="Mavix Solutions provides AI automation services to help businesses automate repetitive tasks, improve workflows, and increase productivity.">
+
+    <meta name="theme-color" content="#101124">
+
+    <script>
+        try {
+            if (sessionStorage.getItem('mavix-nav')) {
+                document.documentElement.classList.add('is-transitioning');
+            }
+        } catch (e) {}
+    </script>
+
+    <link rel="icon" type="image/png" href="../assets/images/logo.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Sora:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Main Website CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/animations.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+
+<body class="page-web-development">
+
+    <!-- Preloader -->
+    <div class="preloader" id="preloader" aria-hidden="true">
+
+        <div class="preloader__inner">
+
+            <img src="../assets/images/logo.png" alt="" class="preloader__logo">
+
+            <div class="preloader__bar">
+                <span class="preloader__bar-fill" id="preloaderFill"></span>
+            </div>
+
+            <p class="preloader__text">Loading experience</p>
+
+        </div>
+
+    </div>
+
+
+    <!-- Page Transition -->
+    <div class="page-transition" id="pageTransition" aria-hidden="true">
+
+        <span class="page-transition__panel"></span>
+        <span class="page-transition__panel"></span>
+        <span class="page-transition__panel"></span>
+
+    </div>
+
+
+    <!-- Custom Cursor -->
+    <div class="cursor" id="cursor" aria-hidden="true">
+        <span class="cursor__dot"></span>
+        <span class="cursor__ring"></span>
+    </div>
+
+
+    <!-- Skip Link -->
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+
+    <!-- Header -->
+    <header class="header" id="header">
+
+        <div class="container header__inner">
+
+            <a href="../index.html" class="header__logo" aria-label="Mavix Solutions Home">
+                <img src="../assets/images/logo.png" alt="Mavix Solutions">
+            </a>
+
+
+            <nav class="nav" id="nav" aria-label="Main navigation">
+
+                <ul class="nav__list">
+
+                    <li>
+                        <a href="../index.html" class="nav__link">Home</a>
+                    </li>
+
+                    <li>
+                        <a href="../about.html" class="nav__link">About</a>
+                    </li>
+
+                    <li class="nav__item--dropdown">
+
+                        <a href="../services.html" class="nav__link is-active" aria-current="page">
+                            Services
+                        </a>
+
+                        <ul class="nav__dropdown">
+
+                            <li>
+                                <a href="web-development.html">Web Development</a>
+                            </li>
+
+                            <li>
+                                <a href="mobile-app-development.html">Mobile App Development</a>
+                            </li>
+
+                            <li>
+                                <a href="ai-automation.html">AI Automation</a>
+                            </li>
+
+                            <li>
+                                <a href="ai-integrations.html">AI Integrations</a>
+                            </li>
+
+                            <li>
+                                <a href="digital-marketing.html">Digital Marketing</a>
+                            </li>
+
+                            <li>
+                                <a href="seo.html">SEO</a>
+                            </li>
+
+                            <li>
+                                <a href="branding-design.html">Branding &amp; Graphic Design</a>
+                            </li>
+
+                        </ul>
+
+                    </li>
+
+                    <li>
+                        <a href="../projects.html" class="nav__link">Projects</a>
+                    </li>
+
+                    <li>
+                        <a href="../team.html" class="nav__link">Team</a>
+                    </li>
+
+                    <li>
+                        <a href="../testimonials.html" class="nav__link">Testimonials</a>
+                    </li>
+
+                   <li><a href="../contact.html" class="nav__link">Contact Us</a></li>
+                </ul>
+
+            </nav>
+
+
+            <div class="header__actions">
+
+                <a href="../contact.html" class="btn btn--primary btn--sm header__cta">
+                    <span>Let's Talk</span>
+                </a>
+
+                <button class="burger"
+                    id="burger"
+                    type="button"
+                    aria-label="Open menu"
+                    aria-expanded="false"
+                    aria-controls="mobileMenu">
+
+                    <span class="burger__line"></span>
+                    <span class="burger__line"></span>
+                    <span class="burger__line"></span>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+
+        <nav class="mobile-menu__nav" aria-label="Mobile navigation">
+
+            <a href="../index.html" class="mobile-menu__link">
+                <span>01</span>Home
+            </a>
+
+            <a href="../about.html" class="mobile-menu__link">
+                <span>02</span>About
+            </a>
+
+            <a href="../services.html" class="mobile-menu__link is-active">
+                <span>03</span>Services
+            </a>
+
+            <a href="../projects.html" class="mobile-menu__link">
+                <span>04</span>Projects
+            </a>
+
+            <a href="../team.html" class="mobile-menu__link">
+                <span>05</span>Team
+            </a>
+
+            <a href="../testimonials.html" class="mobile-menu__link">
+                <span>06</span>Testimonials
+            </a>
+
+            <a href="../contact.html" class="mobile-menu__link">
+                <span>07</span>Contact
+            </a>
+
+        </nav>
+
+
+        <div class="mobile-menu__footer">
+
+            <a href="../contact.html" class="btn btn--primary">
+                <span>Start Your Project</span>
+            </a>
+
+            <p>Digital solutions, engineered to move.</p>
+
+        </div>
+
+    </div>
+
+
+    <!-- Main Content -->
+    <main id="main">
+
+
+        <!-- Hero Section -->
+        <section class="page-hero">
+
+            <canvas
+                class="page-hero__canvas"
+                id="pageCanvas"
+                data-shape="rings"
+                aria-hidden="true">
+            </canvas>
+
+
+            <div class="container page-hero__content">
+
+                <ul class="breadcrumb" data-hero-item aria-label="Breadcrumb">
+
+                    <li>
+                        <a href="../index.html">Home</a>
+                    </li>
+
+                    <li>
+                        <a href="../services.html">Services</a>
+                    </li>
+
+                    <li aria-current="page">
+                        AI Automation
+                    </li>
+
+                </ul>
+
+
+                <p class="eyebrow" data-hero-item>
+                    Our Services
+                </p>
+
+
+                <h1 class="page-hero__title" data-hero-title>
+
+                    <span class="line">
+                        <span class="line__inner">
+                            Intelligent
+                        </span>
+                    </span>
+
+                    <span class="line">
+                        <span class="line__inner text-gradient">
+                            AI Automation
+                        </span>
+                    </span>
+
+                    <span class="line">
+                        <span class="line__inner">
+                            Solutions
+                        </span>
+                    </span>
+
+                </h1>
+
+
+                <p class="page-hero__subtitle" data-hero-item>
+                    Smarter workflows. Less manual work. Better productivity.
+                </p>
+
+
+                <p class="page-hero__text" data-hero-item>
+                    We help businesses automate repetitive tasks, streamline
+                    everyday workflows, and improve efficiency through
+                    intelligent AI-powered automation solutions.
+                </p>
+
+
+                <div class="hero__buttons" data-hero-item>
+
+                    <a href="../contact.html" class="btn btn--primary btn--lg">
+                        <span>Get Started</span>
+                    </a>
+
+                    <a href="#our-services" class="btn btn--ghost btn--lg">
+                        <span>Explore Services</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- About AI Automation -->
+        <section class="section">
+
+            <div class="container split">
+
+                <div>
+
+                    <p class="eyebrow" data-reveal>
+                        About AI Automation
+                    </p>
+
+                    <h2 class="section__title" data-reveal>
+                        Making Business Workflows Smarter and More Efficient
+                    </h2>
+
+                </div>
+
+
+                <div data-reveal>
+
+                    <p class="section__text">
+                        At Mavix Solutions, we help businesses use artificial
+                        intelligence and automation to simplify everyday
+                        operations and reduce repetitive manual work.
+                    </p>
+
+                    <p class="section__text">
+                        From automated workflows and AI-powered chatbots
+                        to business process automation, we create solutions
+                        that help teams save time, improve productivity,
+                        and focus on more important tasks.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- What We Offer -->
+        <section class="section services" id="our-services">
+
+            <div class="container">
+
+                <div class="section__head">
+
+                    <p class="eyebrow" data-reveal>
+                        What We Offer
+                    </p>
+
+                    <h2 class="section__title" data-reveal>
+                        Our AI Automation Solutions
+                    </h2>
+
+                    <p class="section__text" data-reveal>
+                        Intelligent automation services designed to
+                        simplify business operations and improve workflows.
+                    </p>
+
+                </div>
+
+
+                <div class="grid-3">
+
+
+                    <article class="glass-card feature-card" data-reveal data-tilt>
+
+                        <span class="feature-card__num">01</span>
+
+                        <h3>Business Process Automation</h3>
+
+                        <p>
+                            Automating repetitive business tasks and
+                            workflows to save time and improve efficiency.
+                        </p>
+
+                    </article>
+
+
+                    <article class="glass-card feature-card" data-reveal data-tilt>
+
+                        <span class="feature-card__num">02</span>
+
+                        <h3>AI Chatbot Automation</h3>
+
+                        <p>
+                            AI-powered chatbots that help businesses
+                            respond to common customer questions.
+                        </p>
+
+                    </article>
+
+
+                    <article class="glass-card feature-card" data-reveal data-tilt>
+
+                        <span class="feature-card__num">03</span>
+
+                        <h3>AI Calling Automation</h3>
+
+                        <p>
+                            AI-powered voice systems for handling
+                            routine calls and customer interactions.
+                        </p>
+
+                    </article>
+
+
+                    <article class="glass-card feature-card" data-reveal data-tilt>
+
+                        <span class="feature-card__num">04</span>
+
+                        <h3>Workflow Automation</h3>
+
+                        <p>
+                            Connecting different business tools and
+                            automating tasks across everyday workflows.
+                        </p>
+
+                    </article>
+
+
+                    <article class="glass-card feature-card" data-reveal data-tilt>
+
+                        <span class="feature-card__num">05</span>
+
+                        <h3>Lead Management Automation</h3>
+
+                        <p>
+                            Automating lead collection, organization,
+                            and follow-up processes for businesses.
+                        </p>
+
+                    </article>
+
+
+                    <article class="glass-card feature-card" data-reveal data-tilt>
+
+                        <span class="feature-card__num">06</span>
+
+                        <h3>AI-Powered Task Automation</h3>
+
+                        <p>
+                            Using AI tools to simplify routine tasks,
+                            process information, and support daily operations.
+                        </p>
+
+                    </article>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- Technologies -->
+        <section class="section expertise">
+
+            <div class="container">
+
+                <div class="section__head">
+
+                    <p class="eyebrow" data-reveal>
+                        Our Technologies
+                    </p>
+
+                    <h2 class="section__title" data-reveal>
+                        Technologies We Work With
+                    </h2>
+
+                    <p class="section__text" data-reveal>
+                        We work with modern AI platforms, automation tools,
+                        and integration technologies to build useful
+                        business automation solutions.
+                    </p>
+
+                </div>
+
+
+                <div class="grid-4">
+
+
+                    <article class="expertise-item" data-reveal>
+                        <h3>OpenAI</h3>
+                        <p>AI-powered language and automation solutions.</p>
+                    </article>
+
+
+                    <article class="expertise-item" data-reveal>
+                        <h3>n8n</h3>
+                        <p>Workflow automation and application connections.</p>
+                    </article>
+
+
+                    <article class="expertise-item" data-reveal>
+                        <h3>Make</h3>
+                        <p>Visual automation between business applications.</p>
+                    </article>
+
+
+                    <article class="expertise-item" data-reveal>
+                        <h3>Zapier</h3>
+                        <p>Connecting apps and automating repetitive tasks.</p>
+                    </article>
+
+
+                    <article class="expertise-item" data-reveal>
+                        <h3>Python</h3>
+                        <p>Custom automation and backend development.</p>
+                    </article>
+
+
+                    <article class="expertise-item" data-reveal>
+                        <h3>REST APIs</h3>
+                        <p>Connecting different platforms and services.</p>
+                    </article>
+
+
+                    <article class="expertise-item" data-reveal>
+                        <h3>Webhooks</h3>
+                        <p>Triggering automated actions between applications.</p>
+                    </article>
+
+
+                    <article class="expertise-item" data-reveal>
+                        <h3>AI Agents</h3>
+                        <p>AI-powered systems for handling defined tasks.</p>
+                    </article>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- Development Process -->
+        <section class="section">
+
+            <div class="container">
+
+                <div class="section__head">
+
+                    <p class="eyebrow" data-reveal>
+                        How We Work
+                    </p>
+
+                    <h2 class="section__title" data-reveal>
+                        Our AI Automation Process
+                    </h2>
+
+                    <p class="section__text" data-reveal>
+                        A structured approach to understanding your
+                        business needs and building effective automation.
+                    </p>
+
+                </div>
+
+
+                <div class="process__list">
+
+
+                    <article class="process-step" data-reveal>
+
+                        <span class="process-step__num">01</span>
+
+                        <h3 class="process-step__title">
+                            Understanding Requirements
+                        </h3>
+
+                        <p>
+                            We understand your business operations,
+                            repetitive tasks, and automation goals.
+                        </p>
+
+                    </article>
+
+
+                    <article class="process-step" data-reveal>
+
+                        <span class="process-step__num">02</span>
+
+                        <h3 class="process-step__title">
+                            Workflow Planning
+                        </h3>
+
+                        <p>
+                            We identify suitable automation opportunities
+                            and plan how different tools will work together.
+                        </p>
+
+                    </article>
+
+
+                    <article class="process-step" data-reveal>
+
+                        <span class="process-step__num">03</span>
+
+                        <h3 class="process-step__title">
+                            Automation Development
+                        </h3>
+
+                        <p>
+                            We build and connect the required automation
+                            workflows, AI tools, and business applications.
+                        </p>
+
+                    </article>
+
+
+                    <article class="process-step" data-reveal>
+
+                        <span class="process-step__num">04</span>
+
+                        <h3 class="process-step__title">
+                            Testing &amp; Optimization
+                        </h3>
+
+                        <p>
+                            We test the automation, resolve issues,
+                            and improve the workflow for reliable operation.
+                        </p>
+
+                    </article>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- Contact CTA -->
+        <section class="section cta">
+
+            <div class="container">
+
+                <div class="cta__box">
+
+                    <canvas
+                        class="cta__canvas"
+                        aria-hidden="true">
+                    </canvas>
+
+
+                    <div class="cta__content">
+
+                        <p class="eyebrow" data-reveal>
+                            Let's Work Together
+                        </p>
+
+                        <h2 class="cta__title" data-reveal>
+                            Ready to Automate Your Business?
+                        </h2>
+
+                        <p class="cta__text" data-reveal>
+                            Let's discuss your business processes and
+                            discover how AI automation can save time,
+                            simplify tasks, and improve productivity.
+                        </p>
+
+
+                        <div class="cta__buttons" data-reveal>
+
+                            <a href="../contact.html" class="btn btn--primary btn--lg">
+                                <span>Contact Us</span>
+                            </a>
+
+                            <a href="../services.html" class="btn btn--ghost btn--lg">
+                                <span>Explore More Services</span>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="container">
+
+            <div class="footer__top">
+
+
+                <!-- Footer Brand -->
+                <div class="footer__col">
+
+                    <a href="../index.html" class="footer__logo">
+                        <img src="../assets/images/logo.png" alt="Mavix Solutions">
+                    </a>
+
+                    <p class="footer__tagline">
+                        Digital solutions, engineered to move.
+                    </p>
+
+                    <p class="footer__desc">
+                        We help businesses grow through modern web development,
+                        mobile applications, AI solutions, and digital services.
+                    </p>
+
+                </div>
+
+
+                <!-- Quick Links -->
+                <div class="footer__col">
+
+                    <h4 class="footer__heading">
+                        Quick Links
+                    </h4>
+
+                    <ul>
+
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="../about.html">About</a></li>
+                        <li><a href="../services.html">Services</a></li>
+                        <li><a href="../projects.html">Projects</a></li>
+                        <li><a href="../contact.html">Contact</a></li>
+
+                    </ul>
+
+                </div>
+
+
+                <!-- Services -->
+                <div class="footer__col">
+          <h4 class="footer__heading">Services</h4>
+          <ul>
+            <li><a href="web-development.html">Web Development</a></li>
+            <li><a href="mobile-app-development.html">Mobile Apps</a></li>
+            
+            <li><a href="ai-automation.html">AI Automation</a></li>
+            <li><a href="ai-integrations.html">AI Integrations</a></li>
+            <li><a href="digital-marketing.html">Digital Marketing</a></li>
+            <li><a href="seo.html">SEO</a></li>
+            
+            
+            <li><a href="branding-design.html">Branding &amp; Design</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col footer__col--contact">
+          <h4 class="footer__heading">Get in Touch</h4>
+          <ul>
+            <li>
+    Email address:
+    <a href="mailto:infomavixsolutions@gmail.com">
+        infomavixsolutions@gmail.com
+    </a>
+</li>
+
+<li>
+    Whatsapp:
+    <a href="https://wa.me/923119765839" target="_blank" rel="noopener noreferrer">
+        +92 311 9765839
+    </a>
+    
+</li>
+
+<li>Country: Pakistan</li>
+          </ul>
+
+          <form class="newsletter" id="newsletterForm" novalidate>
+            <label for="newsletterEmail" class="newsletter__label">Stay in the loop.</label>
+            <p class="newsletter__text">Occasional insights on design, technology, and digital growth.</p>
+            <div class="newsletter__field">
+              <input type="email" id="newsletterEmail" name="email" placeholder="Your email address" required />
+              <button type="submit" class="btn btn--primary btn--sm"><span>Subscribe</span></button>
+            </div>
+           
+          </form>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>© 2026 Mavix Solutions. All rights reserved.</p>
+        <ul class="footer__social" aria-label="Social media">
+          <li><a href="#" aria-label="LinkedIn">LinkedIn</a></li>
+          <li><a href="https://www.instagram.com/mavix_solutions?knvt=MTBhcG1kOXU4d2VuYQ==" aria-label="Instagram">Instagram</a></li>
+          <li><a href="https://www.facebook.com/share/1GQyuVyqD3/" aria-label="Facebook">Facebook</a></li>
+          <li><a href="#" aria-label="X">X</a></li>
+        </ul>
+        <button class="back-top" id="backTop" type="button" aria-label="Back to top">↑</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================= SCRIPTS ========================= -->
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+  <script defer src="../js/animations.js"></script>
+  <script defer src="../js/main.js"></script>
+  <script defer src="../js/motion.js"></script>
+
+  <!-- Mavix Chatbot Widget -->
+<div class="mavix-chat-widget">
+
+    <button class="mavix-chat-toggle" id="mavixChatToggle">
+        <span>✦</span> Chat with us
+    </button>
+
+    <div class="mavix-chat-window" id="mavixChatWindow">
+
+        <iframe
+            src="../chatbot/chatbot.html"
+            title="Mavix AI Assistant"
+        ></iframe>
+
+    </div>
+
+</div>
+
+<script>
+    const chatToggle = document.getElementById("mavixChatToggle");
+    const chatWindow = document.getElementById("mavixChatWindow");
+
+    chatToggle.addEventListener("click", function () {
+        chatWindow.classList.toggle("active");
+    });
+
+    window.addEventListener("message", function (event) {
+        if (event.origin !== window.location.origin) return;
+
+        if (event.data === "mavix-chat-close") {
+            chatWindow.classList.remove("active");
+        }
+    });
+</script>
+  
+</body>
+</html>

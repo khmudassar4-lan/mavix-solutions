@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mavix AI Chatbot</title>
+
+    <link rel="stylesheet" href="chatbot.css">
+</head>
+
+<body>
+
+    <!-- Chatbot Container -->
+    <div class="chatbot">
+
+        <!-- Chatbot Header -->
+        <div class="chatbot__header">
+
+            <div class="chatbot__brand">
+
+                <div class="chatbot__avatar">
+                    AI
+                </div>
+
+                <div class="chatbot__info">
+                    <h3>Mavix AI Assistant</h3>
+                    <p>Online | Ready to help</p>
+                </div>
+
+            </div>
+
+            <button class="chatbot__close" id="closeChat">
+                &times;
+            </button>
+
+        </div>
+
+
+        <!-- Chat Messages -->
+        <div class="chatbot__messages" id="chatMessages">
+
+            <!-- Welcome Message -->
+            <div class="message message--bot">
+
+                <div class="message__content">
+                    Assalam-o-Alaikum! 👋 Welcome to Mavix Solutions.
+
+                    How can I help you today?
+                </div>
+
+            </div>
+
+
+            <!-- Quick Questions -->
+            <div class="chatbot__quick-actions">
+
+                <button class="quick-btn">
+                    Website Development
+                </button>
+
+                <button class="quick-btn">
+                    Mobile App Development
+                </button>
+
+                <button class="quick-btn">
+                    AI Automation
+                </button>
+
+                <button class="quick-btn">
+                    Digital Marketing
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- Chat Input -->
+        <div class="chatbot__input-area">
+
+            <form id="chatForm">
+
+                <input
+                    type="text"
+                    id="chatInput"
+                    placeholder="Type your message..."
+                    autocomplete="off"
+                >
+
+                <button type="submit" id="sendBtn">
+                    Send
+                </button>
+
+            </form>
+
+            <p class="chatbot__footer-text">
+                Powered by Mavix Solutions
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <script src="chatbot.js"></script>
+    
+
+</body>
+</html>

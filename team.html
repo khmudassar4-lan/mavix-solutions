@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Team | Mavix Solutions</title>
+  <meta name="description" content="Meet the people behind Mavix Solutions: designers, developers, automation specialists and marketers working together as one team." />
+  <meta name="theme-color" content="#101124" />
+ 
+
+  <link rel="icon" type="image/png" href="assets/images/logo.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+ <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+
+<body class="page-team">
+
+  <!-- Preloader -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__inner">
+      <img src="assets/images/logo.png" alt="" class="preloader__logo" />
+      <div class="preloader__bar"><span class="preloader__bar-fill" id="preloaderFill"></span></div>
+      <p class="preloader__text">Loading experience</p>
+    </div>
+  </div>
+
+  <!-- Page transition overlay -->
+  <div class="page-transition" id="pageTransition" aria-hidden="true">
+    <span class="page-transition__panel"></span>
+    <span class="page-transition__panel"></span>
+    <span class="page-transition__panel"></span>
+  </div>
+
+  <!-- Custom cursor -->
+  <div class="cursor" id="cursor" aria-hidden="true">
+    <span class="cursor__dot"></span>
+    <span class="cursor__ring"></span>
+  </div>
+
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ========================= HEADER ========================= -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="index.html" class="header__logo" aria-label="Mavix Solutions home">
+        <img src="assets/images/logo.png" alt="Mavix Solutions" />
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Main navigation">
+        <ul class="nav__list">
+          <li><a href="index.html" class="nav__link">Home</a></li>
+          <li><a href="about.html" class="nav__link">About</a></li>
+          <li class="nav__item--dropdown">
+            <a href="services.html" class="nav__link">Services</a>
+            <ul class="nav__dropdown">
+              <li><a href="pages/web-development.html">Web Development</a></li>
+            <li><a href="pages/mobile-app-development.html">Mobile Apps</a></li>
+            
+            <li><a href="pages/ai-automation.html">AI Automation</a></li>
+            <li><a href="pages/ai-integrations.html">AI Integrations</a></li>
+            <li><a href="pages/digital-marketing.html">Digital Marketing</a></li>
+            <li><a href="pages/seo.html">SEO</a></li>
+            
+            
+            <li><a href="pages/branding-design.html">Branding &amp; Design</a></li>
+            </ul>
+          </li>
+          <li><a href="projects.html" class="nav__link">Projects</a></li>
+          
+          <li><a href="team.html" class="nav__link is-active" aria-current="page">Team</a></li>
+          <li><a href="testimonials.html" class="nav__link">Testimonials</a></li>
+          <li><a href="contact.html" class="nav__link">Contact Us</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <a href="contact.html" class="btn btn--primary btn--sm header__cta"><span>Let's Talk</span></a>
+        <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+          <span class="burger__line"></span>
+          <span class="burger__line"></span>
+          <span class="burger__line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav class="mobile-menu__nav" aria-label="Mobile navigation">
+      <li><a href="pages/web-development.html">Web Development</a></li>
+            <li><a href="pages/mobile-app-development.html">Mobile Apps</a></li>
+            
+            <li><a href="pages/ai-automation.html">AI Automation</a></li>
+            <li><a href="pages/ai-integrations.html">AI Integrations</a></li>
+            <li><a href="pages/digital-marketing.html">Digital Marketing</a></li>
+            <li><a href="pages/seo.html">SEO</a></li>
+            
+            
+            <li><a href="pages/branding-design.html">Branding &amp; Design</a></li>
+    </nav>
+    <div class="mobile-menu__footer">
+      <a href="contact.html" class="btn btn--primary"><span>Start Your Project</span></a>
+      <p>Digital solutions, engineered to move.</p>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <!-- ========================= PAGE HERO ========================= -->
+    <section class="page-hero">
+      <canvas class="page-hero__canvas" id="pageCanvas" data-shape="sphere" aria-hidden="true"></canvas>
+
+      <div class="container page-hero__content">
+        <ul class="breadcrumb" data-hero-item aria-label="Breadcrumb">
+          <li><a href="index.html">Home</a></li>
+          <li aria-current="page">Team</li>
+        </ul>
+        <p class="eyebrow" data-hero-item>Our Team</p>
+        <h1 class="page-hero__title" data-hero-title>
+          <span class="line"><span class="line__inner">The people behind</span></span>
+          <span class="line"><span class="line__inner text-gradient">the work.</span></span>
+        </h1>
+        <p class="page-hero__subtitle" data-hero-item>Designers, developers and strategists, working as one team.</p>
+        <p class="page-hero__text" data-hero-item>
+          Good digital work comes from people who listen, think carefully and care about the details. Here is who you will be working with.
+        </p>
+        <div class="hero__buttons" data-hero-item>
+          <a href="contact.html" class="btn btn--primary btn--lg"><span>Work With Us</span></a>
+          <a href="#members" class="btn btn--ghost btn--lg"><span>Meet the Team</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================= HOW WE'RE ORGANISED ========================= -->
+    <section class="section expertise" id="disciplines">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow" data-reveal>Four Disciplines</p>
+          <h2 class="section__title" data-reveal>Different skills, one shared goal.</h2>
+          <p class="section__text" data-reveal>
+            Our team brings together the skills a modern digital project needs, so ideas move from sketch to launch without losing anything in handover.
+          </p>
+        </div>
+
+        <div class="expertise__grid">
+          <div class="expertise-item" data-reveal>
+            <h3 class="expertise-item__title">Build</h3>
+            <p>Developers who turn designs into fast, secure and maintainable websites, apps and stores.</p>
+          </div>
+          <div class="expertise-item" data-reveal>
+            <h3 class="expertise-item__title">Design</h3>
+            <p>Designers who shape interfaces, brands and visuals with a clear point of view.</p>
+          </div>
+          <div class="expertise-item" data-reveal>
+            <h3 class="expertise-item__title">Automate</h3>
+            <p>Specialists who bring practical AI and automation into the way businesses work.</p>
+          </div>
+          <div class="expertise-item" data-reveal>
+            <h3 class="expertise-item__title">Grow</h3>
+            <p>Marketers and SEO specialists who help the right audience find and stay with your brand.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================= TEAM MEMBERS ========================= -->
+    <section class="section team" id="members">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow" data-reveal>Meet the Team</p>
+          <h2 class="section__title" data-reveal>Real people. Real craft.</h2>
+          <p class="section__text" data-reveal>
+            <span class="placeholder-note">Placeholder content</span><br /><br />
+            The cards below are placeholders. Replace each with a real team member: a photo, their name and their role. Remove any extra cards you do not need.
+          </p>
+        </div>
+
+        <div class="grid-4">
+          <article class="glass-card team-card" data-reveal data-tilt>
+            <div class="team-card__avatar">
+              <img src="assets/images/ceo.png" alt="CEO">
+            
+            </div>
+            <h3>Mubeen ur Rehman</h3>
+            <span>FOUNDER/CEO</span>
+          </article>
+
+          <article class="glass-card team-card" data-reveal data-tilt>
+            <div class="team-card__avatar"><img src="assets/images/co-founder.png" alt="CEO"></div>
+            <h3>Mudassar Ahmed</h3>
+            <span>CO FOUNDER</span>
+          </article>
+
+          <article class="glass-card team-card" data-reveal data-tilt>
+            <div class="team-card__avatar">Photo</div>
+            <h3>Hamza Malik</h3>
+            <span> Head of AI & Automation AI</span>
+          </article>
+
+          <article class="glass-card team-card" data-reveal data-tilt>
+            <div class="team-card__avatar">Photo</div>
+            <h3>Usman Tariq</h3>
+            <span> Lead Web Developer Development</span>
+          </article>
+
+          <article class="glass-card team-card" data-reveal data-tilt>
+            <div class="team-card__avatar">Photo</div>
+            <h3>Hassan Ahmed</h3>
+            <span> Lead App Developer App Development</span>
+          </article>
+
+          <article class="glass-card team-card" data-reveal data-tilt>
+            <div class="team-card__avatar">Photo</div>
+            <h3>Huma Khalil</h3>
+            <span> Head of Digital Marketing</span>
+          </article>
+
+          <article class="glass-card team-card" data-reveal data-tilt>
+            <div class="team-card__avatar">Photo</div>
+            <h3>Ayesha Khan</h3>
+            <span> Business Development Manager Sales</span>
+          </article>
+
+          <article class="glass-card team-card" data-reveal data-tilt>
+            <div class="team-card__avatar">Photo</div>
+            <h3>Bilal Shah</h3>
+            <span> UI/UX Designer</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================= HOW WE WORK AS A TEAM ========================= -->
+    <section class="section culture" id="culture">
+      <div class="container split">
+        <div>
+          <p class="eyebrow" data-reveal>How We Work</p>
+          <h2 class="section__title" data-reveal>A team that thinks like part of yours.</h2>
+          <p class="section__text" data-reveal>
+            You will not be handed between departments. The people who understand your goals stay involved from the first conversation through to launch and beyond.
+          </p>
+        </div>
+
+        <ul class="check-list" data-reveal>
+          <li><strong>Collaborative.</strong> Design, development and marketing share ideas early, not at the end.</li>
+          <li><strong>Curious.</strong> We keep learning new tools and adopt them when they genuinely help.</li>
+          <li><strong>Accountable.</strong> Clear ownership on every project, so you know who to talk to.</li>
+          <li><strong>Open.</strong> Honest updates, plain language and welcome feedback.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ========================= JOIN US ========================= -->
+    <section class="section join" id="join">
+      <div class="container">
+        <div class="glass-card feature-card" data-reveal data-tilt style="padding:clamp(1.75rem,4vw,3rem);max-width:860px;margin-inline:auto;text-align:center;align-items:center">
+          <span class="feature-card__num">Careers</span>
+          <h3 style="font-size:var(--fs-xl)">Want to join Mavix Solutions?</h3>
+          <p style="max-width:56ch">
+    At Mavix Solutions, we bring together creativity, technology and innovation to help businesses grow in the digital world. Our expertise covers web development, mobile app development, AI automation, AI integrations, digital marketing, SEO, and branding & design. We believe in teamwork, continuous learning and delivering reliable digital solutions that help our clients achieve their goals.
+</p>
+          <a href="contact.html" class="btn btn--ghost"><span>Get in Touch</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================= FINAL CTA ========================= -->
+    <section class="section cta" id="cta">
+      <div class="container">
+        <div class="cta__box" data-reveal>
+          <canvas class="cta__canvas" id="ctaCanvas" aria-hidden="true"></canvas>
+          <div class="cta__content">
+            <h2 class="cta__title">Let's meet over your next project.</h2>
+            <p class="cta__text">
+    Looking to grow your business online? Whether you need web development, mobile apps, AI automation, AI integrations, digital marketing, SEO, or branding and design, Mavix Solutions is here to help. Let's discuss your ideas and find the right digital solution for your business.
+</p>
+            <div class="cta__buttons">
+              <a href="contact.html" class="btn btn--primary btn--lg"><span>Start Your Project</span></a>
+              <a href="services.html" class="btn btn--ghost btn--lg"><span>Explore Our Services</span></a>
+              
+            <p class="cta__micro">
+    Prefer email? Reach us at
+    <a href="mailto:infomavixsolutions@gmail.com">
+        infomavixsolutions@gmail.com
+    </a>
+</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========================= FOOTER ========================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a href="index.html" class="footer__logo" aria-label="Mavix Solutions home">
+            <img src="assets/images/logo.png" alt="Mavix Solutions" />
+          </a>
+          <p class="footer__tagline">Digital solutions, engineered to move.</p>
+          <p class="footer__desc">
+            Mavix Solutions is a digital agency delivering web, mobile, AI, design, and marketing solutions for modern businesses.
+          </p>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__heading">Company</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            
+            <li><a href="team.html">Our Team</a></li>
+            <li><a href="testimonials.html">Testimonials</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__heading">Services</h4>
+          <ul>
+            <li><a href="pages/web-development.html">Web Development</a></li>
+            <li><a href="pages/mobile-app-development.html">Mobile Apps</a></li>
+            
+            <li><a href="pages/ai-automation.html">AI Automation</a></li>
+            <li><a href="pages/ai-integrations.html">AI Integrations</a></li>
+            <li><a href="pages/digital-marketing.html">Digital Marketing</a></li>
+            <li><a href="pages/seo.html">SEO</a></li>
+            
+            
+            <li><a href="pages/branding-design.html">Branding &amp; Design</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col footer__col--contact">
+          <h4 class="footer__heading">Get in Touch</h4>
+          <ul>
+           <li>
+    Email address:
+    <a href="mailto:infomavixsolutions@gmail.com">
+        infomavixsolutions@gmail.com
+    </a>
+</li>
+
+<li>
+    Phone number:
+    <a href="https://wa.me/923119765839" target="_blank" rel="noopener noreferrer">
+        +92 311 9765839
+    </a>
+    
+</li>
+
+<li>Country: Pakistan</li>
+          </ul>
+
+          <form class="newsletter" id="newsletterForm" novalidate>
+            <label for="newsletterEmail" class="newsletter__label">Stay in the loop.</label>
+            <p class="newsletter__text">Occasional insights on design, technology, and digital growth.</p>
+            <div class="newsletter__field">
+              <input type="email" id="newsletterEmail" name="email" placeholder="Your email address" required />
+              <button type="submit" class="btn btn--primary btn--sm"><span>Subscribe</span></button>
+            </div>
+            
+          </form>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>© 2026 Mavix Solutions. All rights reserved.</p>
+        <ul class="footer__social" aria-label="Social media">
+          <li><a href="#" aria-label="LinkedIn">LinkedIn</a></li>
+          <li><a href="https://www.instagram.com/mavix_solutions?knvt=MTBhcG1kOXU4d2VuYQ==" aria-label="Instagram">Instagram</a></li>
+          <li><a href="https://www.facebook.com/share/1GQyuVyqD3/" aria-label="Facebook">Facebook</a></li>
+          <li><a href="#" aria-label="X">X</a></li>
+        </ul>
+        <button class="back-top" id="backTop" type="button" aria-label="Back to top">↑</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================= SCRIPTS ========================= -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+  <script defer src="js/animations.js"></script>
+  <script defer src="js/main.js"></script>
+  <script defer src="js/motion.js"></script>
+
+
+<!-- Mavix Chatbot Widget -->
+<div class="mavix-chat-widget">
+
+    <button class="mavix-chat-toggle" id="mavixChatToggle">
+        <span>✦</span> Chat with us
+    </button>
+
+    <div class="mavix-chat-window" id="mavixChatWindow">
+
+        <iframe
+            src="chatbot/chatbot.html"
+            title="Mavix AI Assistant"
+        ></iframe>
+
+    </div>
+
+</div>
+
+<script>
+    const chatToggle = document.getElementById("mavixChatToggle");
+    const chatWindow = document.getElementById("mavixChatWindow");
+
+    chatToggle.addEventListener("click", function () {
+        chatWindow.classList.toggle("active");
+    });
+
+    window.addEventListener("message", function (event) {
+        if (event.origin !== window.location.origin) return;
+
+        if (event.data === "mavix-chat-close") {
+            chatWindow.classList.remove("active");
+        }
+    });
+</script>
+
+</body>
+</html>
