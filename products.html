@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Products | Mavix Solutions</title>
+  <meta name="description" content="Ready-to-use digital products from Mavix Solutions: websites, apps, AI tools and more, built to help your business launch faster." />
+  <meta name="theme-color" content="#101124" />
+
+  <link rel="icon" type="image/png" href="assets/images/logo.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+ 
+  <link rel="stylesheet" href="css/responsive.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+
+<body class="page-products">
+
+  <!-- Preloader -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__inner">
+      <img src="assets/images/logo.png" alt="" class="preloader__logo" />
+      <div class="preloader__bar"><span class="preloader__bar-fill" id="preloaderFill"></span></div>
+      <p class="preloader__text">Loading experience</p>
+    </div>
+  </div>
+
+  <!-- Page transition overlay -->
+  <div class="page-transition" id="pageTransition" aria-hidden="true">
+    <span class="page-transition__panel"></span>
+    <span class="page-transition__panel"></span>
+    <span class="page-transition__panel"></span>
+  </div>
+
+  <!-- Custom cursor -->
+  <div class="cursor" id="cursor" aria-hidden="true">
+    <span class="cursor__dot"></span>
+    <span class="cursor__ring"></span>
+  </div>
+
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ========================= HEADER ========================= -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="index.html" class="header__logo" aria-label="Mavix Solutions home">
+        <img src="assets/images/logo.png" alt="Mavix Solutions" />
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Main navigation">
+        <ul class="nav__list">
+          <li><a href="index.html" class="nav__link">Home</a></li>
+          <li><a href="about.html" class="nav__link">About</a></li>
+          <li class="nav__item--dropdown">
+            <a href="services.html" class="nav__link">Services</a>
+            <ul class="nav__dropdown">
+              <li><a href="pages/web-development.html">Web Development</a></li>
+            <li><a href="pages/mobile-app-development.html">Mobile Apps</a></li>
+            
+            <li><a href="pages/ai-automation.html">AI Automation</a></li>
+            <li><a href="pages/ai-integrations.html">AI Integrations</a></li>
+            <li><a href="pages/digital-marketing.html">Digital Marketing</a></li>
+            <li><a href="pages/seo.html">SEO</a></li>
+            
+            
+            <li><a href="pages/branding-design.html">Branding &amp; Design</a></li>
+            </ul>
+          </li>
+          <li><a href="projects.html" class="nav__link">Projects</a></li>
+          <li><a href="products.html" class="nav__link is-active" aria-current="page">Products</a></li>
+          
+          <li><a href="team.html" class="nav__link">Team</a></li>
+          <li><a href="testimonials.html" class="nav__link">Testimonials</a></li>
+          <li><a href="contact.html" class="nav__link">Contact Us</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <a href="contact.html" class="btn btn--primary btn--sm header__cta"><span>Let's Talk</span></a>
+        <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+          <span class="burger__line"></span>
+          <span class="burger__line"></span>
+          <span class="burger__line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav class="mobile-menu__nav" aria-label="Mobile navigation">
+      <a href="index.html" class="mobile-menu__link"><span>01</span>Home</a>
+      <a href="about.html" class="mobile-menu__link"><span>02</span>About</a>
+      <a href="services.html" class="mobile-menu__link"><span>03</span>Services</a>
+      <a href="projects.html" class="mobile-menu__link"><span>04</span>Projects</a>
+      <a href="products.html" class="mobile-menu__link is-active"><span>05</span>Products</a>
+      
+      <a href="team.html" class="mobile-menu__link"><span>06</span>Team</a>
+      <a href="testimonials.html" class="mobile-menu__link"><span>07</span>Testimonials</a>
+      <a href="contact.html" class="mobile-menu__link"><span>08</span>Contact</a>
+    </nav>
+    <div class="mobile-menu__footer">
+      <a href="contact.html" class="btn btn--primary"><span>Start Your Project</span></a>
+      <p>Digital solutions, engineered to move.</p>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <!-- ========================= PAGE HERO ========================= -->
+    <section class="page-hero">
+      <canvas class="page-hero__canvas" id="pageCanvas" data-shape="octa" aria-hidden="true"></canvas>
+
+      <div class="container page-hero__content">
+        <ul class="breadcrumb" data-hero-item aria-label="Breadcrumb">
+          <li><a href="index.html">Home</a></li>
+          <li aria-current="page">Products</li>
+        </ul>
+        <p class="eyebrow" data-hero-item>Our Products</p>
+        <h1 class="page-hero__title" data-hero-title>
+          <span class="line"><span class="line__inner">Ready to use,</span></span>
+          <span class="line"><span class="line__inner text-gradient">built to perform.</span></span>
+        </h1>
+        <p class="page-hero__subtitle" data-hero-item>Digital products that help your business launch faster.</p>
+        <p class="page-hero__text" data-hero-item>
+          Besides custom projects, we build ready-made digital products. Browse what is available, and contact us to get one set up for your business.
+        </p>
+        <div class="hero__buttons" data-hero-item>
+          <a href="#products" class="btn btn--primary btn--lg"><span>Browse Products</span></a>
+          <a href="contact.html" class="btn btn--ghost btn--lg"><span>Ask a Question</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================= PRODUCT GRID ========================= -->
+    <section class="section projects" id="products">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow" data-reveal>What We Offer</p>
+          <h2 class="section__title" data-reveal>Choose the product that fits your business.</h2>
+          <p class="section__text" data-reveal>
+            Every product can be adjusted to your brand and your needs. Not sure which one suits you? Tell us about your business and we will help you pick.
+          </p>
+        </div>
+
+        <div class="projects__grid">
+
+          <!-- ===== PRODUCT CARD 1 ===== -->
+         <article class="project-card product-card" data-reveal data-tilt>
+  <div class="project-card__media product-card__media">
+    <img src="assets/images/automate.jpeg" alt="Mavix ContentFlow preview" width="1200" height="400" loading="lazy" onerror="this.onerror=null;this.src='assets/images/products/placeholder.svg';" />
+  </div>
+  <div class="project-card__body product-card__body">
+    <span class="tag">Social Media Automation</span>
+    <h3 class="project-card__title">Mavix ContentFlow</h3>
+    <p>Plan, generate and publish engaging content across all your social media platforms automatically, and track how it performs from one dashboard.</p>
+    <ul class="product-card__features">
+      <li>AI content generation</li>
+      <li>Auto scheduling and multi-platform posting</li>
+      <li>Performance tracking and analytics</li>
+    </ul>
+    <div class="product-card__foot">
+      
+      <br>
+      <br>
+      <a href="contact.html" class="btn btn--primary btn--sm"><span>Start Free Trial</span></a>
+    </div>
+  </div>
+</article>
+
+          <!-- ===== PRODUCT CARD 2 ===== -->
+          <article class="project-card product-card" data-reveal data-tilt>
+  <div class="project-card__media product-card__media">
+    <img src="assets/images/gym.jpeg" alt="Mavix GymManager preview" width="1200" height="400" loading="lazy" onerror="this.onerror=null;this.src='assets/images/products/placeholder.svg';" />
+  </div>
+  <div class="project-card__body product-card__body">
+    <span class="tag">Gym Management Software</span>
+    <h3 class="project-card__title">Mavix GymManager</h3>
+    <p>A complete gym management solution. Handle members, payments, classes and reports in one easy-to-use, cloud-based system, so you can manage your gym smarter, not harder.</p>
+    <ul class="product-card__features">
+      <li>Member management and QR code check-in</li>
+      <li>Automated payments and reminders</li>
+      <li>Class scheduling, reports and analytics</li>
+    </ul>
+    <div class="product-card__foot">
+      
+      <br>
+      
+      <a href="contact.html" class="btn btn--primary btn--sm"><span>Get Started Free</span></a>
+    </div>
+  </div>
+</article>
+
+          <!-- ===== PRODUCT CARD 3 ===== -->
+          <article class="project-card product-card" data-reveal data-tilt>
+  <div class="project-card__media product-card__media">
+    <img src="assets/images/web.jpeg" alt="Mavix Website Upgrader preview" width="1200" height="400" loading="lazy" onerror="this.onerror=null;this.src='assets/images/products/placeholder.svg';" />
+  </div>
+  <div class="project-card__body product-card__body">
+    <span class="tag">Web Tool</span>
+    <h3 class="project-card__title">Mavix Website Upgrader</h3>
+    <p>Turn an old website into a modern, high-performing one. Enter your current website URL and get an upgraded version with a fresh design, with your upgrade requests saved in Google Sheets.</p>
+    <ul class="product-card__features">
+      <li>Automatic modern UI upgrade</li>
+      <li>Better performance and SEO-ready</li>
+      <li>Upgrade data saved in Google Sheets</li>
+    </ul>
+    <div class="product-card__foot">
+      
+      <br>
+      <br>
+      <a href="contact.html" class="btn btn--primary btn--sm"><span>Upgrade My Website</span></a>
+    </div>
+  </div>
+</article>
+
+          <!-- ======================================================================
+               HOW TO ADD A NEW PRODUCT
+               1. Copy one whole <article class="project-card product-card"> ... </article> block above.
+               2. Paste it right here, just before the closing </div> of this grid.
+               3. Change: the image file name (product-4.jpg), alt text, category tag,
+                  product name, description, 3 features, and the price.
+               4. Save your thumbnail in assets/images/products/ with that same file name.
+               ====================================================================== -->
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================= WHY OUR PRODUCTS ========================= -->
+    <section class="section covers" id="why-products">
+      <div class="container split">
+        <div>
+          <p class="eyebrow" data-reveal>Why Choose Our Products</p>
+          <h2 class="section__title" data-reveal>Faster to launch, easy to make your own.</h2>
+          <p class="section__text" data-reveal>
+            You do not have to start from zero. Our products give you a solid base, and we adapt it to your business.
+          </p>
+        </div>
+
+        <ul class="check-list" data-reveal>
+          <li><strong>Quick to start.</strong> A tested base means less waiting and fewer surprises.</li>
+          <li><strong>Customised for you.</strong> Your branding, your content and your requirements.</li>
+          <li><strong>Built with care.</strong> Clean, responsive and ready for every device.</li>
+          <li><strong>Support after launch.</strong> Talk to us any time you need help or changes.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ========================= FINAL CTA ========================= -->
+    <section class="section cta" id="cta">
+      <div class="container">
+        <div class="cta__box" data-reveal>
+          <canvas class="cta__canvas" id="ctaCanvas" aria-hidden="true"></canvas>
+          <div class="cta__content">
+            <h2 class="cta__title">Need something different?</h2>
+            <p class="cta__text">
+              If you do not see exactly what you need, we can build it for you. Tell us your idea and we will suggest the best next step.
+            </p>
+            <div class="cta__buttons">
+              <a href="contact.html" class="btn btn--primary btn--lg"><span>Contact Us</span></a>
+              <a href="services.html" class="btn btn--ghost btn--lg"><span>Explore Our Services</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========================= FOOTER ========================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a href="index.html" class="footer__logo" aria-label="Mavix Solutions home">
+            <img src="assets/images/logo.png" alt="Mavix Solutions" />
+          </a>
+          <p class="footer__tagline">Digital solutions, engineered to move.</p>
+          <p class="footer__desc">
+            Mavix Solutions is a digital agency delivering web, mobile, AI, design, and marketing solutions for modern businesses.
+          </p>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__heading">Company</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="products.html">Products</a></li>
+            
+            <li><a href="team.html">Our Team</a></li>
+            <li><a href="testimonials.html">Testimonials</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__heading">Services</h4>
+          <ul>
+             <li><a href="pages/web-development.html">Web Development</a></li>
+            <li><a href="pages/mobile-app-development.html">Mobile Apps</a></li>
+            
+            <li><a href="pages/ai-automation.html">AI Automation</a></li>
+            <li><a href="pages/ai-integrations.html">AI Integrations</a></li>
+            <li><a href="pages/digital-marketing.html">Digital Marketing</a></li>
+            <li><a href="pages/seo.html">SEO</a></li>
+            
+            
+            <li><a href="pages/branding-design.html">Branding &amp; Design</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col footer__col--contact">
+          <h4 class="footer__heading">Get in Touch</h4>
+          <ul>
+            <li>
+    Email address:
+    <a href="mailto:infomavixsolution@gmail.com">
+        infomavixsolution@gmail.com
+    </a>
+</li>
+
+<li>
+    Phone number:
+    <a href="https://wa.me/923119765839" target="_blank" rel="noopener noreferrer">
+        +92 311 9765839
+    </a>
+    
+</li>
+
+<li>Country: Pakistan</li>
+          </ul>
+
+          <form class="newsletter" id="newsletterForm" novalidate>
+            <label for="newsletterEmail" class="newsletter__label">Stay in the loop.</label>
+            <p class="newsletter__text">Occasional insights on design, technology, and digital growth.</p>
+            <div class="newsletter__field">
+              <input type="email" id="newsletterEmail" name="email" placeholder="Your email address" required />
+              <button type="submit" class="btn btn--primary btn--sm"><span>Subscribe</span></button>
+            </div>
+            
+          </form>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>© 2026 Mavix Solutions. All rights reserved.</p>
+        <ul class="footer__social" aria-label="Social media">
+          <li><a href="#" aria-label="LinkedIn">LinkedIn</a></li>
+          <li><a href="https://www.instagram.com/mavix_soutions?knvt=MTBhcG1kOXU4d2VuYQ==" aria-label="Instagram">Instagram</a></li>
+          <li><a href="https://www.facebook.com/share/1GQyuVyqD3/" aria-label="Facebook">Facebook</a></li>
+          
+          <li><a href="#" aria-label="X">X</a></li>
+        </ul>
+        <button class="back-top" id="backTop" type="button" aria-label="Back to top">↑</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================= SCRIPTS ========================= -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+  <script defer src="js/animations.js"></script>
+  <script defer src="js/main.js"></script>
+  <script defer src="js/motion.js"></script>
+
+<!-- Mavix Chatbot Widget -->
+<div class="mavix-chat-widget">
+
+    <button class="mavix-chat-toggle" id="mavixChatToggle">
+        <span>✦</span> Chat with us
+    </button>
+
+    <div class="mavix-chat-window" id="mavixChatWindow">
+
+        <iframe
+            src="chatbot/chatbot.html"
+            title="Mavix AI Assistant"
+        ></iframe>
+
+    </div>
+
+</div>
+
+<script>
+    const chatToggle = document.getElementById("mavixChatToggle");
+    const chatWindow = document.getElementById("mavixChatWindow");
+
+    chatToggle.addEventListener("click", function () {
+        chatWindow.classList.toggle("active");
+    });
+
+    window.addEventListener("message", function (event) {
+        if (event.origin !== window.location.origin) return;
+
+        if (event.data === "mavix-chat-close") {
+            chatWindow.classList.remove("active");
+        }
+    });
+</script>
+
+</body>
+</html>
