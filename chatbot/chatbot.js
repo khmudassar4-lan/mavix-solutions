@@ -6,6 +6,31 @@ const chatbotData = [
         answer: "Assalam-o-Alaikum! Welcome to Mavix Solutions. How can I help you today?"
     },
 
+        {
+        keywords: ["products", "product", "our products", "what products", "your products", "software", "tools"],
+        answer: "We offer three products: Mavix Website Upgrader (turn an old website into a modern one), Mavix ContentFlow (social media content automation) and Mavix GymManager (complete gym management software). Visit our Products page or ask me about any of them."
+    },
+
+    {
+        keywords: ["website upgrader", "upgrader", "upgrade my website", "upgrade website", "old website", "modernize website", "modernise website"],
+        answer: "Mavix Website Upgrader turns an old website into a modern, high-performing one. Enter your old website URL and get an upgraded version with a fresh design, better performance and SEO-ready structure. Your upgrade requests are saved in Google Sheets, and it is 100% free to use."
+    },
+
+    {
+        keywords: ["contentflow", "content flow", "content automation", "social media automation", "auto post", "autopost", "content scheduling", "content generator"],
+        answer: "Mavix ContentFlow helps you plan, generate and publish content across your social media platforms automatically. It includes AI content generation, auto scheduling, multi-platform posting and performance tracking. You can start with a free trial. Contact us for pricing."
+    },
+
+    {
+        keywords: ["gymmanager", "gym manager", "gym management", "gym software", "gym app", "fitness software", "member management"],
+        answer: "Mavix GymManager is a complete gym management solution. It covers member management, automated payments, QR code check-in, class and schedule management, reports and analytics, and notifications and reminders. It is cloud based and includes lifetime updates."
+    },
+
+    {
+        keywords: ["product price", "product pricing", "product cost", "free trial", "demo", "watch demo"],
+        answer: "Mavix Website Upgrader is free to use, and Mavix ContentFlow offers a free trial. For GymManager and other pricing details, please contact our team at infomavixsolution@gmail.com or WhatsApp +92 311 9765839."
+    },
+
     {
         keywords: ["about", "company", "mavix", "who are you", "what is mavix"],
         answer: "Mavix Solutions is a digital solutions company focused on helping businesses grow through modern technology, creative design and digital services."
@@ -188,12 +213,24 @@ function addMessage(message, sender) {
 
 // Generate Reply Function
 
+function keywordMatches(userMessage, keyword) {
+
+    // Short keywords (like "hi", "seo", "ai") must match as whole words only
+    if (keyword.length <= 3) {
+        const pattern = new RegExp("(^|[^a-z0-9])" + keyword + "([^a-z0-9]|$)");
+        return pattern.test(userMessage);
+    }
+
+    return userMessage.includes(keyword);
+
+}
+
 function generateReply(message) {
 
     const userMessage = message.toLowerCase().trim();
 
     const matchedData = chatbotData.find(item =>
-        item.keywords.some(keyword => userMessage.includes(keyword))
+        item.keywords.some(keyword => keywordMatches(userMessage, keyword))
     );
 
     const reply = matchedData ? matchedData.answer : defaultReply;
